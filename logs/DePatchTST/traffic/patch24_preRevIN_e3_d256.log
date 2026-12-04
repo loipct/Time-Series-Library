@@ -1,0 +1,173 @@
+nohup: ignoring input
+Using GPU
+Args in experiment:
+[1mBasic Config[0m
+  Task Name:          long_term_forecast  Is Training:        1                   
+  Model ID:           traffic_96_96       Model:              DePatchTST          
+
+[1mData Loader[0m
+  Data:               custom              Root Path:          ./dataset/traffic/  
+  Data Path:          traffic.csv         Features:           M                   
+  Target:             OT                  Freq:               h                   
+  Checkpoints:        ./checkpoints/      
+
+[1mForecasting Task[0m
+  Seq Len:            96                  Label Len:          48                  
+  Pred Len:           96                  Seasonal Patterns:  Monthly             
+  Inverse:            0                   
+
+[1mModel Parameters[0m
+  Top k:              5                   Num Kernels:        6                   
+  Enc In:             862                 Dec In:             862                 
+  C Out:              862                 d model:            256                 
+  n heads:            8                   e layers:           3                   
+  d layers:           1                   d FF:               512                 
+  Moving Avg:         25                  Factor:             3                   
+  Distil:             1                   Dropout:            0.1                 
+  Embed:              timeF               Activation:         gelu                
+
+[1mRun Parameters[0m
+  Num Workers:        10                  Itr:                1                   
+  Train Epochs:       10                  Batch Size:         16                  
+  Patience:           3                   Learning Rate:      0.0005              
+  Des:                test                Loss:               MSE                 
+  Lradj:              type1               Use Amp:            0                   
+
+[1mGPU[0m
+  Use GPU:            1                   GPU:                0                   
+  Use Multi GPU:      0                   Devices:            0,1,2,3             
+
+[1mDe-stationary Projector Params[0m
+  P Hidden Dims:      128, 128            P Hidden Layers:    2                   
+
+Use GPU: cuda:0
+🚀 Lazy Loading: DePatchTST ...
+
+=======================================================
+>> MODEL CONFIGURATIONS (DePatchTST + TrendMLP):
+ - Task Name          : long_term_forecast
+ - Patch Type         : global
+ - Patch Length       : 24 (Stride: 24)
+ - Sequence / Pred Len: 96 -> 96
+ - Trend Model Type   : MLP
+ - RevIN Mode         : preRevIN
+ - Use Global Token   : True
+ - Use Cross-Attention: True
+ - Master Time Switch : True
+ - Use Seasonal Time  : False (Indices: [0, 1, 2, 3])
+ - Use Trend Time     : True (Indices: [1, 2])
+ - Trend channel mix  : False
+ - Use Future Calendar: True
+=======================================================
+
+Total params: 2,784,059
+Trainable params: 2,784,059
+trend_module.cal_scale: 1
+trend_module.linear_trend.weight: 9,216
+trend_module.linear_trend.bias: 96
+trend_module.time_mlp.0.weight: 24,576
+trend_module.time_mlp.0.bias: 256
+trend_module.time_mlp.3.weight: 24,576
+trend_module.time_mlp.3.bias: 96
+trend_module.cal_channel.weight: 1,724
+trend_module.cal_channel.bias: 862
+patch_embedding.glb_token: 220,672
+patch_embedding.value_embedding.weight: 6,144
+encoder.attn_layers.0.self_attention.query_projection.weight: 65,536
+encoder.attn_layers.0.self_attention.query_projection.bias: 256
+encoder.attn_layers.0.self_attention.key_projection.weight: 65,536
+encoder.attn_layers.0.self_attention.key_projection.bias: 256
+encoder.attn_layers.0.self_attention.value_projection.weight: 65,536
+encoder.attn_layers.0.self_attention.value_projection.bias: 256
+encoder.attn_layers.0.self_attention.out_projection.weight: 65,536
+encoder.attn_layers.0.self_attention.out_projection.bias: 256
+encoder.attn_layers.0.cross_attention.query_projection.weight: 65,536
+encoder.attn_layers.0.cross_attention.query_projection.bias: 256
+encoder.attn_layers.0.cross_attention.key_projection.weight: 65,536
+encoder.attn_layers.0.cross_attention.key_projection.bias: 256
+encoder.attn_layers.0.cross_attention.value_projection.weight: 65,536
+encoder.attn_layers.0.cross_attention.value_projection.bias: 256
+encoder.attn_layers.0.cross_attention.out_projection.weight: 65,536
+encoder.attn_layers.0.cross_attention.out_projection.bias: 256
+encoder.attn_layers.0.conv1.weight: 131,072
+encoder.attn_layers.0.conv1.bias: 512
+encoder.attn_layers.0.conv2.weight: 131,072
+encoder.attn_layers.0.conv2.bias: 256
+encoder.attn_layers.0.norm1.weight: 256
+encoder.attn_layers.0.norm1.bias: 256
+encoder.attn_layers.0.norm3.weight: 256
+encoder.attn_layers.0.norm3.bias: 256
+encoder.attn_layers.0.norm2.weight: 256
+encoder.attn_layers.0.norm2.bias: 256
+encoder.attn_layers.1.self_attention.query_projection.weight: 65,536
+encoder.attn_layers.1.self_attention.query_projection.bias: 256
+encoder.attn_layers.1.self_attention.key_projection.weight: 65,536
+encoder.attn_layers.1.self_attention.key_projection.bias: 256
+encoder.attn_layers.1.self_attention.value_projection.weight: 65,536
+encoder.attn_layers.1.self_attention.value_projection.bias: 256
+encoder.attn_layers.1.self_attention.out_projection.weight: 65,536
+encoder.attn_layers.1.self_attention.out_projection.bias: 256
+encoder.attn_layers.1.cross_attention.query_projection.weight: 65,536
+encoder.attn_layers.1.cross_attention.query_projection.bias: 256
+encoder.attn_layers.1.cross_attention.key_projection.weight: 65,536
+encoder.attn_layers.1.cross_attention.key_projection.bias: 256
+encoder.attn_layers.1.cross_attention.value_projection.weight: 65,536
+encoder.attn_layers.1.cross_attention.value_projection.bias: 256
+encoder.attn_layers.1.cross_attention.out_projection.weight: 65,536
+encoder.attn_layers.1.cross_attention.out_projection.bias: 256
+encoder.attn_layers.1.conv1.weight: 131,072
+encoder.attn_layers.1.conv1.bias: 512
+encoder.attn_layers.1.conv2.weight: 131,072
+encoder.attn_layers.1.conv2.bias: 256
+encoder.attn_layers.1.norm1.weight: 256
+encoder.attn_layers.1.norm1.bias: 256
+encoder.attn_layers.1.norm3.weight: 256
+encoder.attn_layers.1.norm3.bias: 256
+encoder.attn_layers.1.norm2.weight: 256
+encoder.attn_layers.1.norm2.bias: 256
+encoder.attn_layers.2.self_attention.query_projection.weight: 65,536
+encoder.attn_layers.2.self_attention.query_projection.bias: 256
+encoder.attn_layers.2.self_attention.key_projection.weight: 65,536
+encoder.attn_layers.2.self_attention.key_projection.bias: 256
+encoder.attn_layers.2.self_attention.value_projection.weight: 65,536
+encoder.attn_layers.2.self_attention.value_projection.bias: 256
+encoder.attn_layers.2.self_attention.out_projection.weight: 65,536
+encoder.attn_layers.2.self_attention.out_projection.bias: 256
+encoder.attn_layers.2.cross_attention.query_projection.weight: 65,536
+encoder.attn_layers.2.cross_attention.query_projection.bias: 256
+encoder.attn_layers.2.cross_attention.key_projection.weight: 65,536
+encoder.attn_layers.2.cross_attention.key_projection.bias: 256
+encoder.attn_layers.2.cross_attention.value_projection.weight: 65,536
+encoder.attn_layers.2.cross_attention.value_projection.bias: 256
+encoder.attn_layers.2.cross_attention.out_projection.weight: 65,536
+encoder.attn_layers.2.cross_attention.out_projection.bias: 256
+encoder.attn_layers.2.conv1.weight: 131,072
+encoder.attn_layers.2.conv1.bias: 512
+encoder.attn_layers.2.conv2.weight: 131,072
+encoder.attn_layers.2.conv2.bias: 256
+encoder.attn_layers.2.norm1.weight: 256
+encoder.attn_layers.2.norm1.bias: 256
+encoder.attn_layers.2.norm3.weight: 256
+encoder.attn_layers.2.norm3.bias: 256
+encoder.attn_layers.2.norm2.weight: 256
+encoder.attn_layers.2.norm2.bias: 256
+encoder.norm.1.weight: 256
+encoder.norm.1.bias: 256
+head.net.1.weight: 122,880
+head.net.1.bias: 96
+>>>>>>>start training : long_term_forecast_traffic_96_96_DePatchTST_custom_ftM_sl96_ll48_pl96_dm256_nh8_el3_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_test_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 12089
+val 1661
+test 3413
+	iters: 100, epoch: 1 | loss: 0.5089033
+	speed: 0.3279s/iter; left time: 2446.3422s
+	iters: 200, epoch: 1 | loss: 0.4498890
+	speed: 0.2931s/iter; left time: 2157.3680s
+	iters: 300, epoch: 1 | loss: 0.4283023
+	speed: 0.2937s/iter; left time: 2132.5528s
+	iters: 400, epoch: 1 | loss: 0.3929963
+	speed: 0.2931s/iter; left time: 2098.7886s
+./scripts/final/DePatchTST/Traffic_script/DePatchTST_Traffic.sh: line 33: 51445 Killed                  python -u run.py --task_name long_term_forecast --is_training 1 --root_path ./dataset/traffic/ --data_path traffic.csv --model_id traffic_96_96 --model $model_name --data custom --features M --seq_len 96 --label_len 48 --pred_len 96 --e_layers 3 --d_layers 1 --factor 3 --enc_in 862 --dec_in 862 --c_out 862 --d_model 256 --d_ff 512 --trend_time_idx 1 2 --n_heads 8 --batch_size 16 --learning_rate 0.0005 --dropout 0.1 --revin_mode "preRevIN" --patch_len 24 --stride 24 --itr 1
+./scripts/final/DePatchTST/Traffic_script/DePatchTST_Traffic.sh: line 64: 51992 Killed                  python -u run.py --task_name long_term_forecast --is_training 1 --root_path ./dataset/traffic/ --data_path traffic.csv --model_id traffic_96_192 --model $model_name --data custom --features M --seq_len 96 --label_len 48 --pred_len 192 --e_layers 3 --d_layers 1 --factor 3 --enc_in 862 --dec_in 862 --c_out 862 --d_model 512 --d_ff 512 --trend_time_idx 1 2 --n_heads 8 --batch_size 16 --learning_rate 0.0005 --dropout 0.1 --revin_mode "preRevIN" --patch_len 24 --stride 24 --itr 1
+./scripts/final/DePatchTST/Traffic_script/DePatchTST_Traffic.sh: line 94: 52001 Killed                  python -u run.py --task_name long_term_forecast --is_training 1 --root_path ./dataset/traffic/ --data_path traffic.csv --model_id traffic_96_336 --model $model_name --data custom --features M --seq_len 96 --label_len 48 --pred_len 336 --e_layers 2 --d_layers 1 --factor 3 --enc_in 862 --dec_in 862 --c_out 862 --d_model 512 --d_ff 512 --trend_time_idx 1 2 --n_heads 8 --batch_size 16 --learning_rate 0.0005 --dropout 0.1 --revin_mode "preRevIN" --patch_len 24 --stride 24 --itr 1
+./scripts/final/DePatchTST/Traffic_script/DePatchTST_Traffic.sh: line 124: 52012 Killed                  python -u run.py --task_name long_term_forecast --is_training 1 --root_path ./dataset/traffic/ --data_path traffic.csv --model_id traffic_96_720 --model $model_name --data custom --features M --seq_len 96 --label_len 48 --pred_len 720 --e_layers 2 --d_layers 1 --factor 3 --enc_in 862 --dec_in 862 --c_out 862 --d_model 512 --d_ff 512 --trend_time_idx 1 2 --n_heads 8 --batch_size 16 --learning_rate 0.0005 --dropout 0.1 --revin_mode "preRevIN" --patch_len 24 --stride 24 --itr 1
