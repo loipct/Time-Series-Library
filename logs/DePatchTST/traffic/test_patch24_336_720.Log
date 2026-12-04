@@ -278,3 +278,18 @@ Epoch: 8 cost time: 212.67651438713074
 Epoch: 8, Steps: 741 | Train Loss: 0.2689844 Vali Loss: 0.3870028 Test Loss: 0.4688266
 Validation loss decreased (0.388817 --> 0.387003).  Saving model ...
 Updating learning rate to 7.8125e-06
+	iters: 100, epoch: 9 | loss: 0.2781853
+	speed: 0.8069s/iter; left time: 1115.8989s
+	iters: 200, epoch: 9 | loss: 0.2759649
+	speed: 0.2865s/iter; left time: 367.6304s
+	iters: 300, epoch: 9 | loss: 0.2690535
+	speed: 0.2876s/iter; left time: 340.2127s
+	iters: 400, epoch: 9 | loss: 0.2637704
+	speed: 0.2869s/iter; left time: 310.7104s
+	iters: 500, epoch: 9 | loss: 0.2786663
+	speed: 0.2873s/iter; left time: 282.4184s
+	iters: 600, epoch: 9 | loss: 0.2692425
+	speed: 0.2865s/iter; left time: 252.9888s
+	iters: 700, epoch: 9 | loss: 0.2652087
+	speed: 0.2898s/iter; left time: 226.9266s
+Epoch: 9 cost time: 213.79565858840942
