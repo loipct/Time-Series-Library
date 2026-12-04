@@ -60,6 +60,11 @@ if __name__ == '__main__':
     parser.add_argument('--c_out', type=int, default=7, help='output size')
     parser.add_argument('--d_model', type=int, default=512, help='dimension of model')
     parser.add_argument('--n_heads', type=int, default=8, help='num of heads')
+    parser.add_argument('--trend_time_idx', type=int, nargs='+',
+                        default=[int(index) for index in
+                                 os.environ.get('TSL_SEARCH_TREND_TIME_IDX', '2').split(',')],
+                        help='indices of calendar features used by the PatchTST trend branch')
+    parser.add_argument('--revin_mode', type=str, default='preRevIN', help='preRevIN or onlyRevINTrend')
     parser.add_argument('--e_layers', type=int, default=2, help='num of encoder layers')
     parser.add_argument('--d_layers', type=int, default=1, help='num of decoder layers')
     parser.add_argument('--d_ff', type=int, default=2048, help='dimension of fcn')
@@ -139,6 +144,7 @@ if __name__ == '__main__':
 
     # TimeXer
     parser.add_argument('--patch_len', type=int, default=16, help='patch length')
+    parser.add_argument('--stride', type=int, default=16, help='stride length')
 
     # GCN
     parser.add_argument('--node_dim', type=int, default=10, help='each node embbed to dim dimentions')

@@ -24,6 +24,14 @@ class Exp_Long_Term_Forecast(Exp_Basic):
 
         if self.args.use_multi_gpu and self.args.use_gpu:
             model = nn.DataParallel(model, device_ids=self.args.device_ids)
+        total_params = sum(p.numel() for p in model.parameters())
+        print(f"Total params: {total_params:,}")
+
+        trainable_params = sum(p.numel() for p in model.parameters() if p.requires_grad)
+        print(f"Trainable params: {trainable_params:,}")
+
+        for name, param in model.named_parameters():
+            print(f"{name}: {param.numel():,}")
         return model
 
     def _get_data(self, flag):
