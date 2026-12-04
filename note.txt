@@ -1,0 +1,45 @@
+
+# download conda package
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh
+source ~/.bashrc
+
+
+git clone https://github.com/loipct/tslib.git
+cd Time-Series-Library
+
+
+conda create -n tslib python=3.11
+conda activate tslib
+
+pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+
+pip install -r requirements.txt
+
+
+# Open the other terminal 
+cd Time-Series-Library/
+conda activate tslib
+
+pip install -U "huggingface_hub[cli]"
+mkdir -p dataset
+hf download thuml/Time-Series-Library \
+    --repo-type dataset \
+    --local-dir ./dataset
+
+
+# Run experiment
+nohup bash ./scripts/long_term_forecast/Traffic_script/TimeXer.sh > logs/attspeclayer/traffic/norm1_3_finalnorm.log 2>&1 &
+nohup bash ./scripts/long_term_forecast/Traffic_script/TimeXer.sh > logs/attspeclayer/traffic/ChannelNorm.log 2>&1 &
+nohup bash ./scripts/long_term_forecast/Traffic_script/TimeXer.sh > logs/attspeclayer/traffic/CNNEn.log 2>&1 &
+
+nohup bash ./scripts/long_term_forecast/ECL_script/TimeXer.sh > logs/attspeclayer/ecl/spec_final_norm2group.log 2>&1 &
+
+
+nvidia-smi
+pkill -9 -f python
+
+
+
+
+nohup bash ./scripts/final/DePatchTST/Traffic_script/DePatchTST_Traffic.sh "Test_baseline_Invert" > logs/DePatchTST/traffic/patch24_preRevIN_lr001.log 2>&1 &
