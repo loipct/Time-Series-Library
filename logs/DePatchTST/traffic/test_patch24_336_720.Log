@@ -293,3 +293,14 @@ Updating learning rate to 7.8125e-06
 	iters: 700, epoch: 9 | loss: 0.2652087
 	speed: 0.2898s/iter; left time: 226.9266s
 Epoch: 9 cost time: 213.79565858840942
+Epoch: 9, Steps: 741 | Train Loss: 0.2683079 Vali Loss: 0.3877494 Test Loss: 0.4689280
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 3.90625e-06
+	iters: 100, epoch: 10 | loss: 0.2801786
+	speed: 0.8314s/iter; left time: 533.7486s
+	iters: 200, epoch: 10 | loss: 0.2702225
+	speed: 0.2884s/iter; left time: 156.3011s
+	iters: 300, epoch: 10 | loss: 0.2668297
+	speed: 0.2879s/iter; left time: 127.2439s
+	iters: 400, epoch: 10 | loss: 0.2553855
+	speed: 0.2865s/iter; left time: 97.9912s
