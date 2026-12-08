@@ -194,3 +194,15 @@
 [2026-12-08 11:52:46] START 34/40 dataset=Weather config=Full pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/parallel4/Weather/Weather_Full_onlyRevINTrend.log
 [2026-12-08 12:01:58] DONE 34/40 dataset=Weather config=Full pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/parallel4/Weather/Weather_Full_onlyRevINTrend.log
 [2026-12-08 12:01:58] START 35/40 dataset=Weather config=Full pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/parallel4/Weather/Weather_Full_preRevIN.log
+[2026-12-08 12:10:16] DONE 35/40 dataset=Weather config=Full pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/parallel4/Weather/Weather_Full_preRevIN.log
+[2026-12-08 12:10:16] START 36/40 dataset=Weather config=Full pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/parallel4/Weather/Weather_Full_onlyRevINTrend.log
+[2026-12-08 12:17:52] DONE 36/40 dataset=Weather config=Full pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/parallel4/Weather/Weather_Full_onlyRevINTrend.log
+[2026-12-08 12:17:52] START 37/40 dataset=Weather config=Full pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/parallel4/Weather/Weather_Full_preRevIN.log
+[2026-12-08 12:27:26] DONE 37/40 dataset=Weather config=Full pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/parallel4/Weather/Weather_Full_preRevIN.log
+[2026-12-08 12:27:26] START 38/40 dataset=Weather config=Full pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/parallel4/Weather/Weather_Full_onlyRevINTrend.log
+[2026-12-08 12:36:10] DONE 38/40 dataset=Weather config=Full pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/parallel4/Weather/Weather_Full_onlyRevINTrend.log
+[2026-12-08 12:36:10] START 39/40 dataset=Weather config=Full pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/parallel4/Weather/Weather_Full_preRevIN.log
+[2026-12-08 12:45:56] DONE 39/40 dataset=Weather config=Full pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/parallel4/Weather/Weather_Full_preRevIN.log
+[2026-12-08 12:45:56] START 40/40 dataset=Weather config=Full pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/parallel4/Weather/Weather_Full_onlyRevINTrend.log
+[2026-12-08 12:57:28] DONE 40/40 dataset=Weather config=Full pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/parallel4/Weather/Weather_Full_onlyRevINTrend.log
+[2026-12-08 12:57:28] RUN_COMPLETE id=20261208_083312_110654 completed=40/40
