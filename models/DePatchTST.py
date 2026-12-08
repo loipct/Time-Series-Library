@@ -118,13 +118,19 @@ class PatchGlobalEmbedding(nn.Module):
         dropout,
         use_time_features=True,
         time_feature_dim=2,
+        use_global_token=True,
     ):
         super().__init__()
         self.patch_len = patch_len
         self.stride = stride
         self.use_time = use_time_features
+        self.use_global_token = use_global_token
         self.value_embedding = nn.Linear(patch_len, d_model, bias=False)
-        self.glb_token = nn.Parameter(torch.randn(1, n_vars, 1, d_model))
+        self.glb_token = (
+            nn.Parameter(torch.randn(1, n_vars, 1, d_model))
+            if self.use_global_token
+            else None
+        )
         self.position_embedding = PositionalEmbedding(d_model)
         self.dropout = nn.Dropout(dropout)
 
@@ -145,12 +151,15 @@ class PatchGlobalEmbedding(nn.Module):
         x = self.value_embedding(x) + self.position_embedding(x)
         x = x.reshape(B, C, patch_num, -1)
 
-        glb = self.glb_token.expand(B, -1, -1, -1)
-        if self.use_time and time_features is not None:
-            time_ctx = self.time_context(time_features).mean(dim=1)[:, None, None, :]
-            glb = glb + self.time_scale * time_ctx + time_ctx
+        if self.glb_token is not None:
+            glb = self.glb_token.expand(B, -1, -1, -1)
+            if self.use_time and time_features is not None:
+                time_ctx = self.time_context(time_features).mean(dim=1)[:, None, None, :]
+                glb = glb + self.time_scale * time_ctx + time_ctx
 
-        x = torch.cat([x, glb], dim=2).reshape(B * C, patch_num + 1, -1)
+            x = torch.cat([x, glb], dim=2)
+
+        x = x.reshape(B * C, x.shape[2], -1)
         return self.dropout(x), C
 
 # =========================================================================
@@ -743,7 +752,7 @@ class Model(nn.Module):
         self.pred_len = configs.pred_len
         # Tuỳ chọn RevIN: 'preRevIN' hoặc 'onlyRevINTrend'
         self.revin_mode = getattr(configs, "revin_mode", "onlyRevINTrend")
-        self.use_global_token = getattr(configs, "use_global_token", True)
+        self.use_global_token = bool(getattr(configs, "use_global_token", True))
         # Tuỳ chọn Embedding: 'global' hoặc 'period', 'period_2d', 'block_period', 'downsampling'
         self.patch_type = getattr(configs, "patch_type", "global").lower()
 
@@ -757,6 +766,8 @@ class Model(nn.Module):
         self.trend_channel_mixing = getattr(configs, "trend_channel_mixing", False)
         self.trend_model_type = getattr(configs, "trend_model", "mlp").lower()
         self.use_cross_attn = getattr(configs, "use_cross_attn", True)
+        if self.patch_type == "global" and not self.use_global_token:
+            self.use_cross_attn = False
         self.norm_type = getattr(configs, "norm_type", "std")
 
         seasonal_dim = len(self.seasonal_time_idx)
@@ -825,8 +836,13 @@ class Model(nn.Module):
                 configs.dropout,
                 use_time_features=self.use_seasonal_time,
                 time_feature_dim=seasonal_dim,
+                use_global_token=self.use_global_token,
             )
-            total_tokens = ((self.seq_len - self.patch_len) // self.stride) + 2
+            total_tokens = (
+                (self.seq_len - self.patch_len) // self.stride
+                + 1
+                + int(self.use_global_token)
+            )
         elif self.patch_type == "block_period":
             block_size = 6
             patch_len = 24
@@ -852,6 +868,7 @@ class Model(nn.Module):
             )
             total_tokens = self.seq_len // self.patch_len  - 1 + 1
         else:
+            print("patch_embedding")
             self.patch_embedding = PatchEmbedding(
                 configs.d_model, self.patch_len, self.stride, self.stride, configs.dropout
             )
@@ -939,234 +956,3 @@ class Model(nn.Module):
             return self.forecast(x_enc, x_mark_enc, x_dec, x_mark_dec)[:, -self.pred_len :, :]
         return None
 
-
-
-
-# import torch
-# import torch.nn as nn
-# import torch.nn.functional as F
-# from layers.Embed import PositionalEmbedding
-# from layers.SelfAttention_Family import AttentionLayer, FullAttention
-# from layers.Transformer_EncDec import Encoder
-
-
-# class EncoderLayer_Custom(nn.Module):
-#     def __init__(
-#         self,
-#         self_attention,
-#         cross_attention,
-#         d_model,
-#         d_ff=None,
-#         dropout=0.1,
-#         activation="relu",
-#         use_cross_attn=True,
-#         n_vars=None,
-#     ):
-#         super().__init__()
-#         d_ff = d_ff or 4 * d_model
-#         self.self_attention = self_attention
-#         self.cross_attention = cross_attention
-#         self.use_cross_attn = use_cross_attn
-#         self.n_vars = n_vars
-
-#         self.conv1 = nn.Conv1d(in_channels=d_model, out_channels=d_ff, kernel_size=1)
-#         self.conv2 = nn.Conv1d(in_channels=d_ff, out_channels=d_model, kernel_size=1)
-#         self.norm1 = nn.LayerNorm(d_model)
-#         self.norm3 = nn.LayerNorm(d_model)
-#         if use_cross_attn:
-#             self.norm2 = nn.LayerNorm(d_model)
-#         self.dropout = nn.Dropout(dropout)
-#         self.activation = F.relu if activation == "relu" else F.gelu
-
-#     def forward(self, x, attn_mask=None, tau=None, delta=None):
-#         # 1. Intra-variable self-attention
-#         new_x, _ = self.self_attention(x, x, x, attn_mask=attn_mask, tau=tau, delta=None)
-#         x = self.norm1(x + self.dropout(new_x))
-
-#         # 2. Inter-variable attention (Global Tokens)
-#         if self.use_cross_attn and self.cross_attention is not None and self.n_vars is not None:
-#             B = x.shape[0] // self.n_vars
-#             C, D = self.n_vars, x.shape[-1]
-
-#             x_glb_ori = x[:, -1, :].unsqueeze(1)
-#             x_glb = torch.reshape(x_glb_ori, (B, C, D))
-
-#             x_glb_attn, _ = self.cross_attention(x_glb, x_glb, x_glb, attn_mask=None, tau=tau, delta=delta)
-#             x_glb_attn = torch.reshape(self.dropout(x_glb_attn), (B * C, D)).unsqueeze(1)
-
-#             x_glb = self.norm2(x_glb_ori + x_glb_attn)
-#             x = torch.cat([x[:, :-1, :], x_glb], dim=1)
-
-#         # 3. FFN
-#         y = self.dropout(self.activation(self.conv1(x.transpose(-1, 1))))
-#         y = self.dropout(self.conv2(y).transpose(-1, 1))
-
-#         return self.norm3(x + y), None
-
-
-# class PatchGlobalEmbedding(nn.Module):
-#     def __init__(
-#         self,
-#         n_vars,
-#         d_model,
-#         patch_len,
-#         stride,
-#         dropout,
-#         use_time_features=True,
-#         time_feature_dim=2,
-#     ):
-#         super().__init__()
-#         self.patch_len = patch_len
-#         self.stride = stride
-#         self.use_time = use_time_features
-#         self.value_embedding = nn.Linear(patch_len, d_model, bias=False)
-#         self.glb_token = nn.Parameter(torch.randn(1, n_vars, 1, d_model))
-#         self.position_embedding = PositionalEmbedding(d_model)
-#         self.dropout = nn.Dropout(dropout)
-
-#         if self.use_time:
-#             self.time_context = nn.Sequential(
-#                 nn.Linear(time_feature_dim, d_model),
-#                 nn.GELU(),
-#                 nn.Linear(d_model, d_model),
-#             )
-#             self.time_scale = nn.Parameter(torch.tensor(0.1))
-
-#     def forward(self, x, time_features=None):
-#         B, C, _ = x.shape
-#         x = x.unfold(dimension=-1, size=self.patch_len, step=self.stride)
-#         patch_num = x.shape[-2]
-#         x = x.reshape(B * C, patch_num, self.patch_len)
-
-#         x = self.value_embedding(x) + self.position_embedding(x)
-#         x = x.reshape(B, C, patch_num, -1)
-
-#         glb = self.glb_token.expand(B, -1, -1, -1)
-#         if self.use_time and time_features is not None:
-#             time_ctx = self.time_context(time_features).mean(dim=1)[:, None, None, :]
-#             glb = glb + self.time_scale * time_ctx + time_ctx
-
-#         x = torch.cat([x, glb], dim=2).reshape(B * C, patch_num + 1, -1)
-#         return self.dropout(x), C
-
-
-# class Transpose(nn.Module):
-#     def __init__(self, *dims):
-#         super().__init__()
-#         self.dims = dims
-
-#     def forward(self, x):
-#         return x.transpose(*self.dims)
-
-
-# class FlattenHead(nn.Module):
-#     def __init__(self, nf, target_window, head_dropout=0):
-#         super().__init__()
-#         self.net = nn.Sequential(
-#             nn.Flatten(start_dim=-2),
-#             nn.Linear(nf, target_window),
-#             nn.Dropout(head_dropout),
-#         )
-
-#     def forward(self, x):
-#         return self.net(x)
-
-
-# class Model(nn.Module):
-#     def __init__(self, configs):
-#         super().__init__()
-#         self.patch_len = int(configs.patch_len)
-#         self.stride = int(configs.stride)
-#         self.task_name = configs.task_name
-#         self.seq_len = configs.seq_len
-#         self.pred_len = configs.pred_len
-#         self.use_revin = getattr(configs, "use_revin", True)
-#         self.use_cross_attn = getattr(configs, "use_cross_attn", True)
-
-#         master_time = getattr(configs, "use_time_features", True)
-#         self.use_seasonal_time = master_time and getattr(configs, "use_seasonal_time", False)
-#         self.seasonal_time_idx = getattr(configs, "seasonal_time_idx", [0, 1, 2, 3])
-#         seasonal_dim = len(self.seasonal_time_idx)
-
-#         print("\n" + "=" * 55)
-#         print(">> MODEL CONFIGURATIONS (PatchTST + Global Token):")
-#         print(f" - Task Name          : {self.task_name}")
-#         print(f" - Patch Length       : {self.patch_len} (Stride: {self.stride})")
-#         print(f" - Sequence / Pred Len: {self.seq_len} -> {self.pred_len}")
-#         print(f" - Use RevIN          : {self.use_revin}")
-#         print(f" - Use Cross-Attention: {self.use_cross_attn}")
-#         print(f" - Use Time Features  : {self.use_seasonal_time} (Indices: {self.seasonal_time_idx})")
-#         print("=" * 55 + "\n")
-
-#         self.patch_embedding = PatchGlobalEmbedding(
-#             n_vars=configs.enc_in,
-#             d_model=configs.d_model,
-#             patch_len=self.patch_len,
-#             stride=self.stride,
-#             dropout=configs.dropout,
-#             use_time_features=self.use_seasonal_time,
-#             time_feature_dim=seasonal_dim,
-#         )
-#         total_tokens = ((self.seq_len - self.patch_len) // self.stride) + 2
-#         self.head_nf = configs.d_model * total_tokens
-
-#         self.encoder = Encoder(
-#             [
-#                 EncoderLayer_Custom(
-#                     AttentionLayer(
-#                         FullAttention(False, configs.factor, attention_dropout=configs.dropout),
-#                         configs.d_model,
-#                         configs.n_heads,
-#                     ),
-#                     AttentionLayer(
-#                         FullAttention(False, configs.factor, attention_dropout=configs.dropout),
-#                         configs.d_model,
-#                         configs.n_heads,
-#                     ) if self.use_cross_attn else None,
-#                     configs.d_model,
-#                     configs.d_ff,
-#                     dropout=configs.dropout,
-#                     activation=configs.activation,
-#                     use_cross_attn=self.use_cross_attn,
-#                     n_vars=configs.enc_in,
-#                 )
-#                 for _ in range(configs.e_layers)
-#             ],
-#             norm_layer=nn.Sequential(
-#                 Transpose(1, 2), nn.BatchNorm1d(configs.d_model), Transpose(1, 2)
-#             ),
-#         )
-
-#         self.head = FlattenHead(self.head_nf, configs.pred_len, configs.dropout)
-
-#     def _norm(self, x):
-#         mean = x.mean(dim=1, keepdim=True).detach()
-#         std = torch.sqrt(torch.var(x - mean, dim=1, keepdim=True, unbiased=False) + 1e-5).detach()
-#         return (x - mean) / std, mean, std
-
-#     def forecast(self, x_enc, x_mark_enc=None, x_dec=None, x_mark_dec=None):
-#         if self.use_revin:
-#             x_in, mean, std = self._norm(x_enc)
-#         else:
-#             x_in = x_enc
-
-#         x_in = x_in.transpose(1, 2)  # [B, C, L]
-
-#         time_feat = None
-#         if self.use_seasonal_time and x_mark_enc is not None:
-#             time_feat = x_mark_enc[:, :, self.seasonal_time_idx]
-
-#         enc_out, n_vars = self.patch_embedding(x_in, time_features=time_feat)
-#         enc_out, _ = self.encoder(enc_out)
-#         enc_out = enc_out.reshape(-1, n_vars, enc_out.shape[-2], enc_out.shape[-1]).permute(0, 1, 3, 2)
-#         dec_out = self.head(enc_out).transpose(1, 2)
-
-#         if self.use_revin:
-#             dec_out = dec_out * std + mean
-
-#         return dec_out
-
-#     def forward(self, x_enc, x_mark_enc=None, x_dec=None, x_mark_dec=None, mask=None):
-#         if self.task_name in ["long_term_forecast", "short_term_forecast"]:
-#             return self.forecast(x_enc, x_mark_enc, x_dec, x_mark_dec)[:, -self.pred_len:, :]
-#         return None

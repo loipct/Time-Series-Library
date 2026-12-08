@@ -1,0 +1,106 @@
+# Time-Series-Library: setup and experiment notes
+
+## 1. Set up the environment
+
+```bash
+# Install Miniconda if it is not already installed.
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh
+source ~/.bashrc
+
+# Clone the repository if it is not already present.
+git clone https://github.com/loipct/Time-Series-Library.git
+cd Time-Series-Library
+
+conda create -n tslib python=3.11
+conda activate tslib
+pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+pip install -r requirements.txt
+```
+
+## 2. Download datasets
+
+```bash
+cd /home/ubuntu/Time-Series-Library
+conda activate tslib
+pip install -U "huggingface_hub[cli]"
+mkdir -p dataset
+hf download thuml/Time-Series-Library \
+  --repo-type dataset \
+  --local-dir ./dataset
+```
+
+## 3. Run four DePatchTST configurations in parallel
+
+This starts one worker per configuration:
+
+- `Full`: runs both `preRevIN` and `onlyRevINTrend`.
+- `Full-cal`, `Full-cross`, `Full-cross-global`: use the RevIN mode from the original dataset scripts.
+- Traffic is currently disabled in `run_all_DePatchTST.sh`.
+
+The current matrix contains 100 runs: 40 for `Full`, and 20 for each other configuration. Each dataset/configuration/RevIN log contains all four prediction horizons.
+
+```bash
+cd /home/ubuntu/Time-Series-Library
+LOG_BASE=logs/DePatchTST/parallel4
+mkdir -p "$LOG_BASE/pids"
+
+for config in Full Full-cal Full-cross Full-cross-global; do
+  CONFIGS="$config" \
+  REVIN_MODE_POLICY=full_both_others_original \
+  LOG_ROOT="$LOG_BASE" \
+  nohup bash scripts/final/DePatchTST/run_all_DePatchTST.sh \
+    >/dev/null 2>&1 </dev/null &
+  PID=$!
+  echo "$PID" > "$LOG_BASE/pids/${config}.pid"
+  echo "Started $config (PID $PID)"
+done
+```
+
+Logs are written under `logs/DePatchTST/parallel4/<dataset>/`. The shared progress file is `logs/DePatchTST/parallel4/run_all_DePatchTST.final`; worker PIDs are in `logs/DePatchTST/parallel4/pids/`.
+
+## 4. Monitor the runs
+
+```bash
+tail -f logs/DePatchTST/parallel4/run_all_DePatchTST.final
+```
+
+Check the worker processes:
+
+```bash
+cd /home/ubuntu/Time-Series-Library
+for config in Full Full-cal Full-cross Full-cross-global; do
+  pid=$(cat "logs/DePatchTST/parallel4/pids/${config}.pid")
+  ps -o pid,ppid,cmd -p "$pid" --ppid "$pid"
+done
+```
+
+Monitor GPU use (press `Ctrl+C` to stop monitoring):
+
+```bash
+nvidia-smi --query-gpu=utilization.gpu,memory.used,memory.total --format=csv -l 1
+```
+
+## 5. Stop the four workers
+
+This sends `TERM` to each worker's active Python process and then to its runner. It does not use a broad process-name kill.
+
+```bash
+cd /home/ubuntu/Time-Series-Library
+for config in Full Full-cal Full-cross Full-cross-global; do
+  runner_pid=$(cat "logs/DePatchTST/parallel4/pids/${config}.pid")
+  runner_cmd=$(ps -p "$runner_pid" -o args=)
+
+  if [[ "$runner_cmd" == *run_all_DePatchTST.sh* ]]; then
+    for child_pid in $(ps -o pid= --ppid "$runner_pid"); do
+      kill -TERM "$child_pid"
+    done
+    sleep 1
+    if kill -0 "$runner_pid" 2>/dev/null; then
+      kill -TERM "$runner_pid"
+    fi
+  else
+    echo "$config: runner is not running (PID $runner_pid)"
+  fi
+done
+```

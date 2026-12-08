@@ -6,6 +6,14 @@ from utils.print_args import print_args
 import random
 import numpy as np
 
+
+def parse_bool(value):
+    normalized = value.lower()
+    if normalized in ('true', 'false'):
+        return normalized == 'true'
+    raise argparse.ArgumentTypeError("expected 'true' or 'false'")
+
+
 if __name__ == '__main__':
     fix_seed = 2021
     random.seed(fix_seed)
@@ -65,6 +73,15 @@ if __name__ == '__main__':
                                  os.environ.get('TSL_SEARCH_TREND_TIME_IDX', '2').split(',')],
                         help='indices of calendar features used by the PatchTST trend branch')
     parser.add_argument('--revin_mode', type=str, default='preRevIN', help='preRevIN or onlyRevINTrend')
+    parser.add_argument('--use_global_token', type=parse_bool, default=True,
+                        help='whether to use the global token (true or false)')
+    parser.add_argument('--use_cross_attn', type=parse_bool, default=True,
+                        help='whether to use cross-variable attention (true or false)')
+    parser.add_argument('--use_trend_time', type=parse_bool, default=True,
+                        help='whether to use time features in the trend branch (true or false)')
+    parser.add_argument('--use_time_features', '--master_time', dest='use_time_features',
+                        type=parse_bool, default=True,
+                        help='master switch for time features (true or false)')
     parser.add_argument('--e_layers', type=int, default=2, help='num of encoder layers')
     parser.add_argument('--d_layers', type=int, default=1, help='num of decoder layers')
     parser.add_argument('--d_ff', type=int, default=2048, help='dimension of fcn')

@@ -1,0 +1,61 @@
+[2026-12-08 07:34:06] RUN_START id=20261208_073406_20356 total=40
+[2026-12-08 07:34:06] START 1/40 dataset=ETTh1 pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_96_96_preRevIN_20261208_073406_20356.log
+[2026-12-08 07:34:07] FAILED 1/40 dataset=ETTh1 pred_len=96 revin_mode=preRevIN exit=1 log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_96_96_preRevIN_20261208_073406_20356.log
+[2026-12-08 07:35:15] RUN_START id=20261208_073515_20864 total=40
+[2026-12-08 07:35:15] START 1/40 dataset=ETTh1 pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_96_96_preRevIN_20261208_073515_20864.log
+[2026-12-08 07:36:20] DONE 1/40 dataset=ETTh1 pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_96_96_preRevIN_20261208_073515_20864.log
+[2026-12-08 07:36:20] START 2/40 dataset=ETTh1 pred_len=96 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_96_96_onlyRevINTrend_20261208_073515_20864.log
+[2026-12-08 07:37:57] DONE 2/40 dataset=ETTh1 pred_len=96 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_96_96_onlyRevINTrend_20261208_073515_20864.log
+[2026-12-08 07:37:57] START 3/40 dataset=ETTh1 pred_len=192 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_96_192_preRevIN_20261208_073515_20864.log
+[2026-12-08 07:39:35] DONE 3/40 dataset=ETTh1 pred_len=192 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_96_192_preRevIN_20261208_073515_20864.log
+[2026-12-08 07:39:35] START 4/40 dataset=ETTh1 pred_len=192 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_96_192_onlyRevINTrend_20261208_073515_20864.log
+[2026-12-08 07:45:24] RUN_START id=20261208_074524_33686 total=40
+[2026-12-08 07:45:24] START 1/40 dataset=ETTh1 pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl96_dm256_patch24_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 07:46:36] DONE 1/40 dataset=ETTh1 pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl96_dm256_patch24_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 07:46:36] START 2/40 dataset=ETTh1 pred_len=96 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl96_dm256_patch24_gttrue_catrue_tttrue_mttrue_onlyRevINTrend.log
+[2026-12-08 07:48:17] DONE 2/40 dataset=ETTh1 pred_len=96 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl96_dm256_patch24_gttrue_catrue_tttrue_mttrue_onlyRevINTrend.log
+[2026-12-08 07:48:17] START 3/40 dataset=ETTh1 pred_len=192 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl192_dm128_patch24_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 07:49:49] DONE 3/40 dataset=ETTh1 pred_len=192 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl192_dm128_patch24_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 07:49:49] START 4/40 dataset=ETTh1 pred_len=192 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl192_dm128_patch24_gttrue_catrue_tttrue_mttrue_onlyRevINTrend.log
+[2026-12-08 07:51:51] DONE 4/40 dataset=ETTh1 pred_len=192 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl192_dm128_patch24_gttrue_catrue_tttrue_mttrue_onlyRevINTrend.log
+[2026-12-08 07:51:51] START 5/40 dataset=ETTh1 pred_len=336 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl336_dm512_patch24_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 07:53:05] DONE 5/40 dataset=ETTh1 pred_len=336 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl336_dm512_patch24_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 07:53:05] START 6/40 dataset=ETTh1 pred_len=336 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl336_dm512_patch24_gttrue_catrue_tttrue_mttrue_onlyRevINTrend.log
+[2026-12-08 07:55:19] DONE 6/40 dataset=ETTh1 pred_len=336 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl336_dm512_patch24_gttrue_catrue_tttrue_mttrue_onlyRevINTrend.log
+[2026-12-08 07:55:19] START 7/40 dataset=ETTh1 pred_len=720 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl720_dm512_patch24_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 07:56:17] DONE 7/40 dataset=ETTh1 pred_len=720 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl720_dm512_patch24_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 07:56:17] START 8/40 dataset=ETTh1 pred_len=720 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl720_dm512_patch24_gttrue_catrue_tttrue_mttrue_onlyRevINTrend.log
+[2026-12-08 07:57:36] DONE 8/40 dataset=ETTh1 pred_len=720 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_pl720_dm512_patch24_gttrue_catrue_tttrue_mttrue_onlyRevINTrend.log
+[2026-12-08 07:57:36] START 9/40 dataset=ETTh2 pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_pl96_dm256_patch16_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 07:58:22] DONE 9/40 dataset=ETTh2 pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_pl96_dm256_patch16_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 07:58:22] START 10/40 dataset=ETTh2 pred_len=96 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_pl96_dm256_patch16_gttrue_catrue_tttrue_mttrue_onlyRevINTrend.log
+[2026-12-08 08:00:03] DONE 10/40 dataset=ETTh2 pred_len=96 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_pl96_dm256_patch16_gttrue_catrue_tttrue_mttrue_onlyRevINTrend.log
+[2026-12-08 08:00:03] START 11/40 dataset=ETTh2 pred_len=192 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_pl192_dm256_patch16_gttrue_catrue_tttrue_mttrue_preRevIN.log
+[2026-12-08 08:06:00] RUN_START id=20261208_080600_61938 total=160
+[2026-12-08 08:06:00] START 1/160 dataset=ETTh1 config=Full pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_preRevIN.log
+[2026-12-08 08:07:07] DONE 1/160 dataset=ETTh1 config=Full pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_preRevIN.log
+[2026-12-08 08:07:07] START 2/160 dataset=ETTh1 config=Full pred_len=96 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_onlyRevINTrend.log
+[2026-12-08 08:08:53] DONE 2/160 dataset=ETTh1 config=Full pred_len=96 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_onlyRevINTrend.log
+[2026-12-08 08:08:53] START 3/160 dataset=ETTh1 config=Full pred_len=192 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_preRevIN.log
+[2026-12-08 08:10:32] DONE 3/160 dataset=ETTh1 config=Full pred_len=192 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_preRevIN.log
+[2026-12-08 08:10:32] START 4/160 dataset=ETTh1 config=Full pred_len=192 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_onlyRevINTrend.log
+[2026-12-08 08:12:45] DONE 4/160 dataset=ETTh1 config=Full pred_len=192 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_onlyRevINTrend.log
+[2026-12-08 08:12:45] START 5/160 dataset=ETTh1 config=Full pred_len=336 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_preRevIN.log
+[2026-12-08 08:14:27] DONE 5/160 dataset=ETTh1 config=Full pred_len=336 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_preRevIN.log
+[2026-12-08 08:14:27] START 6/160 dataset=ETTh1 config=Full pred_len=336 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_onlyRevINTrend.log
+[2026-12-08 08:17:20] DONE 6/160 dataset=ETTh1 config=Full pred_len=336 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_onlyRevINTrend.log
+[2026-12-08 08:17:20] START 7/160 dataset=ETTh1 config=Full pred_len=720 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_preRevIN.log
+[2026-12-08 08:18:26] DONE 7/160 dataset=ETTh1 config=Full pred_len=720 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_preRevIN.log
+[2026-12-08 08:18:26] START 8/160 dataset=ETTh1 config=Full pred_len=720 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_onlyRevINTrend.log
+[2026-12-08 08:19:54] DONE 8/160 dataset=ETTh1 config=Full pred_len=720 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh1/ETTh1_Full_onlyRevINTrend.log
+[2026-12-08 08:19:54] START 9/160 dataset=ETTh2 config=Full pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_preRevIN.log
+[2026-12-08 08:20:42] DONE 9/160 dataset=ETTh2 config=Full pred_len=96 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_preRevIN.log
+[2026-12-08 08:20:42] START 10/160 dataset=ETTh2 config=Full pred_len=96 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_onlyRevINTrend.log
+[2026-12-08 08:22:27] DONE 10/160 dataset=ETTh2 config=Full pred_len=96 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_onlyRevINTrend.log
+[2026-12-08 08:22:27] START 11/160 dataset=ETTh2 config=Full pred_len=192 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_preRevIN.log
+[2026-12-08 08:23:27] DONE 11/160 dataset=ETTh2 config=Full pred_len=192 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_preRevIN.log
+[2026-12-08 08:23:27] START 12/160 dataset=ETTh2 config=Full pred_len=192 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_onlyRevINTrend.log
+[2026-12-08 08:24:53] DONE 12/160 dataset=ETTh2 config=Full pred_len=192 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_onlyRevINTrend.log
+[2026-12-08 08:24:53] START 13/160 dataset=ETTh2 config=Full pred_len=336 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_preRevIN.log
+[2026-12-08 08:27:46] DONE 13/160 dataset=ETTh2 config=Full pred_len=336 revin_mode=preRevIN log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_preRevIN.log
+[2026-12-08 08:27:46] START 14/160 dataset=ETTh2 config=Full pred_len=336 revin_mode=onlyRevINTrend log=/home/ubuntu/Time-Series-Library/logs/DePatchTST/ETTh2/ETTh2_Full_onlyRevINTrend.log
