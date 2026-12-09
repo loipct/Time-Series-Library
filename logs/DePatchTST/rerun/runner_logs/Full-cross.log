@@ -1,0 +1,43 @@
+[2026-12-09 08:56:37] Starting Full-cross...
+[2026-12-09 08:56:37] RUN_START id=20261209_085637_3689869 total=20
+[2026-12-09 08:56:37] START 1/20 dataset=ETTh1 config=Full-cross pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross_onlyRevINTrend.log
+[2026-12-09 08:57:40] DONE 1/20 dataset=ETTh1 config=Full-cross pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross_onlyRevINTrend.log
+[2026-12-09 08:57:40] START 2/20 dataset=ETTh1 config=Full-cross pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross_onlyRevINTrend.log
+[2026-12-09 08:58:42] DONE 2/20 dataset=ETTh1 config=Full-cross pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross_onlyRevINTrend.log
+[2026-12-09 08:58:42] START 3/20 dataset=ETTh1 config=Full-cross pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:00:13] DONE 3/20 dataset=ETTh1 config=Full-cross pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:00:13] START 4/20 dataset=ETTh1 config=Full-cross pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:01:43] DONE 4/20 dataset=ETTh1 config=Full-cross pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:01:43] START 5/20 dataset=ETTh2 config=Full-cross pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:03:00] DONE 5/20 dataset=ETTh2 config=Full-cross pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:03:00] START 6/20 dataset=ETTh2 config=Full-cross pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:04:09] DONE 6/20 dataset=ETTh2 config=Full-cross pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:04:09] START 7/20 dataset=ETTh2 config=Full-cross pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:05:06] DONE 7/20 dataset=ETTh2 config=Full-cross pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:05:06] START 8/20 dataset=ETTh2 config=Full-cross pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:05:58] DONE 8/20 dataset=ETTh2 config=Full-cross pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:05:58] START 9/20 dataset=ETTm1 config=Full-cross pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:08:47] DONE 9/20 dataset=ETTm1 config=Full-cross pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:08:47] START 10/20 dataset=ETTm1 config=Full-cross pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:12:33] DONE 10/20 dataset=ETTm1 config=Full-cross pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:12:33] START 11/20 dataset=ETTm1 config=Full-cross pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:13:58] DONE 11/20 dataset=ETTm1 config=Full-cross pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:13:58] START 12/20 dataset=ETTm1 config=Full-cross pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:15:57] DONE 12/20 dataset=ETTm1 config=Full-cross pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross_onlyRevINTrend.log
+[2026-12-09 09:15:57] START 13/20 dataset=ETTm2 config=Full-cross pred_len=96 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross_preRevIN.log
+[2026-12-09 09:19:00] DONE 13/20 dataset=ETTm2 config=Full-cross pred_len=96 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross_preRevIN.log
+[2026-12-09 09:19:00] START 14/20 dataset=ETTm2 config=Full-cross pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross_preRevIN.log
+[2026-12-09 09:21:57] DONE 14/20 dataset=ETTm2 config=Full-cross pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross_preRevIN.log
+[2026-12-09 09:21:57] START 15/20 dataset=ETTm2 config=Full-cross pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross_preRevIN.log
+[2026-12-09 09:23:45] DONE 15/20 dataset=ETTm2 config=Full-cross pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross_preRevIN.log
+[2026-12-09 09:23:45] START 16/20 dataset=ETTm2 config=Full-cross pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross_preRevIN.log
+[2026-12-09 09:26:52] DONE 16/20 dataset=ETTm2 config=Full-cross pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross_preRevIN.log
+[2026-12-09 09:26:52] START 17/20 dataset=Weather config=Full-cross pred_len=96 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross_preRevIN.log
+[2026-12-09 09:30:20] DONE 17/20 dataset=Weather config=Full-cross pred_len=96 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross_preRevIN.log
+[2026-12-09 09:30:20] START 18/20 dataset=Weather config=Full-cross pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross_preRevIN.log
+[2026-12-09 09:35:04] DONE 18/20 dataset=Weather config=Full-cross pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross_preRevIN.log
+[2026-12-09 09:35:04] START 19/20 dataset=Weather config=Full-cross pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross_preRevIN.log
+[2026-12-09 09:39:24] DONE 19/20 dataset=Weather config=Full-cross pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross_preRevIN.log
+[2026-12-09 09:39:24] START 20/20 dataset=Weather config=Full-cross pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross_preRevIN.log
+[2026-12-09 09:44:30] DONE 20/20 dataset=Weather config=Full-cross pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross_preRevIN.log
+scripts/final/DePatchTST/run_all_DePatchTST.sh: line 298: unexpected EOF while looking for matching `''
