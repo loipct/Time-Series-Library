@@ -35,3 +35,10 @@
 [2026-12-09 10:11:02] START 17/20 dataset=Weather config=Full-cross-global pred_len=96 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global_preRevIN.log
 [2026-12-09 10:14:23] DONE 17/20 dataset=Weather config=Full-cross-global pred_len=96 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global_preRevIN.log
 [2026-12-09 10:14:23] START 18/20 dataset=Weather config=Full-cross-global pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global_preRevIN.log
+[2026-12-09 10:17:49] DONE 18/20 dataset=Weather config=Full-cross-global pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global_preRevIN.log
+[2026-12-09 10:17:49] START 19/20 dataset=Weather config=Full-cross-global pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global_preRevIN.log
+[2026-12-09 10:21:21] DONE 19/20 dataset=Weather config=Full-cross-global pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global_preRevIN.log
+[2026-12-09 10:21:21] START 20/20 dataset=Weather config=Full-cross-global pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global_preRevIN.log
+[2026-12-09 10:25:23] DONE 20/20 dataset=Weather config=Full-cross-global pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global_preRevIN.log
+[2026-12-09 10:25:23] RUN_COMPLETE id=20261209_094541_3732192 completed=20/20 failed=0
+[2026-12-09 10:25:23] Finished Full-cross-global

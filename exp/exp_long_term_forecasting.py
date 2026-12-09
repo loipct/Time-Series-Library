@@ -30,8 +30,9 @@ class Exp_Long_Term_Forecast(Exp_Basic):
         trainable_params = sum(p.numel() for p in model.parameters() if p.requires_grad)
         print(f"Trainable params: {trainable_params:,}")
 
-        for name, param in model.named_parameters():
-            print(f"{name}: {param.numel():,}")
+        if not getattr(self.args, 'count_params_only', False):
+            for name, param in model.named_parameters():
+                print(f"{name}: {param.numel():,}")
         return model
 
     def _get_data(self, flag):
@@ -85,6 +86,9 @@ class Exp_Long_Term_Forecast(Exp_Basic):
         train_data, train_loader = self._get_data(flag='train')
         vali_data, vali_loader = self._get_data(flag='val')
         test_data, test_loader = self._get_data(flag='test')
+
+        if getattr(self.args, 'count_params_only', False):
+            return
 
         path = os.path.join(self.args.checkpoints, setting)
         if not os.path.exists(path):

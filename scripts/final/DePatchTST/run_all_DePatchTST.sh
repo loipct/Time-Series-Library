@@ -50,7 +50,7 @@ if ((${#configs[@]} == 0)); then
 fi
 for config in "${configs[@]}"; do
   case "$config" in
-    Full|Full-cal|Full-cross|Full-cross-global) ;;
+    Full|Full-cal|Full-cross|Full-cross-global|Full-cross+cal|Full-cross-global+cal) ;;
     *)
       echo "Error: unsupported config '$config'." >&2
       exit 2
@@ -81,6 +81,7 @@ if [[ "$REVIN_MODE_POLICY" == "full_both_others_original" ]]; then
   total_runs=$((${#datasets[@]} * ${#pred_lens[@]} * runs_per_dataset))
 fi
 run_index=0
+failed_runs=0
 log_progress "RUN_START id=$RUN_ID total=$total_runs"
 
 for config in "${configs[@]}"; do
@@ -96,6 +97,12 @@ for config in "${configs[@]}"; do
       ;;
     Full-cross-global)
       USE_GLOBAL_TOKEN=false; USE_CROSS_ATTN=false; USE_TREND_TIME=false; MASTER_TIME=false
+      ;;
+    Full-cross+cal)
+      USE_GLOBAL_TOKEN=true; USE_CROSS_ATTN=false; USE_TREND_TIME=True; MASTER_TIME=True
+      ;;
+    Full-cross-global+cal)
+      USE_GLOBAL_TOKEN=false; USE_CROSS_ATTN=false; USE_TREND_TIME=True; MASTER_TIME=True
       ;;
   esac
 
@@ -289,11 +296,14 @@ for config in "${configs[@]}"; do
         status=$?
         printf '===== FAILED exit=%s =====\n' "$status" >> "$experiment_log"
         log_progress "FAILED $run_index/$total_runs dataset=$dataset config=$config pred_len=$pred_len revin_mode=$revin_mode exit=$status log=$experiment_log"
-        exit "$status"
+        failed_runs=$((failed_runs + 1))
       fi
     done
   done
   done
 done
 
-log_progress "RUN_COMPLETE id=$RUN_ID completed=$run_index/$total_runs"
+log_progress "RUN_COMPLETE id=$RUN_ID completed=$run_index/$total_runs failed=$failed_runs"
+if ((failed_runs > 0)); then
+  exit 1
+fi

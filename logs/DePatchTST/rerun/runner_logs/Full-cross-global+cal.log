@@ -1,0 +1,44 @@
+[2026-12-09 11:26:51] Starting Full-cross-global+cal...
+[2026-12-09 11:26:51] RUN_START id=20261209_112651_3814192 total=20
+[2026-12-09 11:26:51] START 1/20 dataset=ETTh1 config=Full-cross-global+cal pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:27:54] DONE 1/20 dataset=ETTh1 config=Full-cross-global+cal pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:27:54] START 2/20 dataset=ETTh1 config=Full-cross-global+cal pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:28:49] DONE 2/20 dataset=ETTh1 config=Full-cross-global+cal pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:28:49] START 3/20 dataset=ETTh1 config=Full-cross-global+cal pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:30:12] DONE 3/20 dataset=ETTh1 config=Full-cross-global+cal pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:30:12] START 4/20 dataset=ETTh1 config=Full-cross-global+cal pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:31:35] DONE 4/20 dataset=ETTh1 config=Full-cross-global+cal pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh1/ETTh1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:31:35] START 5/20 dataset=ETTh2 config=Full-cross-global+cal pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:32:52] DONE 5/20 dataset=ETTh2 config=Full-cross-global+cal pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:32:52] START 6/20 dataset=ETTh2 config=Full-cross-global+cal pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:34:12] DONE 6/20 dataset=ETTh2 config=Full-cross-global+cal pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:34:12] START 7/20 dataset=ETTh2 config=Full-cross-global+cal pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:34:59] DONE 7/20 dataset=ETTh2 config=Full-cross-global+cal pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:34:59] START 8/20 dataset=ETTh2 config=Full-cross-global+cal pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:36:05] DONE 8/20 dataset=ETTh2 config=Full-cross-global+cal pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTh2/ETTh2_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:36:05] START 9/20 dataset=ETTm1 config=Full-cross-global+cal pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:38:47] DONE 9/20 dataset=ETTm1 config=Full-cross-global+cal pred_len=96 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:38:47] START 10/20 dataset=ETTm1 config=Full-cross-global+cal pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:40:39] DONE 10/20 dataset=ETTm1 config=Full-cross-global+cal pred_len=192 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:40:39] START 11/20 dataset=ETTm1 config=Full-cross-global+cal pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:41:53] DONE 11/20 dataset=ETTm1 config=Full-cross-global+cal pred_len=336 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:41:53] START 12/20 dataset=ETTm1 config=Full-cross-global+cal pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:43:25] DONE 12/20 dataset=ETTm1 config=Full-cross-global+cal pred_len=720 revin_mode=onlyRevINTrend log=logs/DePatchTST/rerun/ETTm1/ETTm1_Full-cross-global+cal_onlyRevINTrend.log
+[2026-12-09 11:43:25] START 13/20 dataset=ETTm2 config=Full-cross-global+cal pred_len=96 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:45:22] DONE 13/20 dataset=ETTm2 config=Full-cross-global+cal pred_len=96 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:45:22] START 14/20 dataset=ETTm2 config=Full-cross-global+cal pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:47:30] DONE 14/20 dataset=ETTm2 config=Full-cross-global+cal pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:47:30] START 15/20 dataset=ETTm2 config=Full-cross-global+cal pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:49:05] DONE 15/20 dataset=ETTm2 config=Full-cross-global+cal pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:49:05] START 16/20 dataset=ETTm2 config=Full-cross-global+cal pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:52:17] DONE 16/20 dataset=ETTm2 config=Full-cross-global+cal pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/rerun/ETTm2/ETTm2_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:52:17] START 17/20 dataset=Weather config=Full-cross-global+cal pred_len=96 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:55:38] DONE 17/20 dataset=Weather config=Full-cross-global+cal pred_len=96 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:55:38] START 18/20 dataset=Weather config=Full-cross-global+cal pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:59:03] DONE 18/20 dataset=Weather config=Full-cross-global+cal pred_len=192 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global+cal_preRevIN.log
+[2026-12-09 11:59:03] START 19/20 dataset=Weather config=Full-cross-global+cal pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global+cal_preRevIN.log
+[2026-12-09 12:02:33] DONE 19/20 dataset=Weather config=Full-cross-global+cal pred_len=336 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global+cal_preRevIN.log
+[2026-12-09 12:02:33] START 20/20 dataset=Weather config=Full-cross-global+cal pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global+cal_preRevIN.log
+[2026-12-09 12:06:41] DONE 20/20 dataset=Weather config=Full-cross-global+cal pred_len=720 revin_mode=preRevIN log=logs/DePatchTST/rerun/Weather/Weather_Full-cross-global+cal_preRevIN.log
+[2026-12-09 12:06:41] RUN_COMPLETE id=20261209_112651_3814192 completed=20/20 failed=0
+[2026-12-09 12:06:41] Finished Full-cross-global+cal

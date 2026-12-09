@@ -104,3 +104,127 @@ for config in Full Full-cal Full-cross Full-cross-global; do
   fi
 done
 ```
+
+
+LOG_BASE=logs/DePatchTST/rerun
+mkdir -p "$LOG_BASE/pids" "$LOG_BASE/runner_logs"
+
+nohup bash -c '
+  set -e
+  LOG_BASE="$1"
+  for config in Full Full-cal Full-cross Full-cross-global; do
+    RUNNER_LOG="$LOG_BASE/runner_logs/${config}.log"
+    echo "[$(date "+%F %T")] Starting $config..." >> "$RUNNER_LOG"
+
+    CONFIGS="$config" \
+    REVIN_MODE_POLICY=full_both_others_original \
+    LOG_ROOT="$LOG_BASE" \
+    bash scripts/final/DePatchTST/run_all_DePatchTST.sh >> "$RUNNER_LOG" 2>&1
+
+    echo "[$(date "+%F %T")] Finished $config" >> "$RUNNER_LOG"
+  done
+' _ "$LOG_BASE" </dev/null >/dev/null 2>&1 &
+
+SEQ_PID=$!
+echo "$SEQ_PID" > "$LOG_BASE/pids/sequential_runner.pid"
+echo "Started sequential runner (PID $SEQ_PID)"
+
+
+
+nohup bash -c '
+  set -e
+  LOG_BASE="$1"
+  for config in Full-cal Full-cross Full-cross-global; do
+    RUNNER_LOG="$LOG_BASE/runner_logs/${config}.log"
+    echo "[$(date "+%F %T")] Starting $config..." >> "$RUNNER_LOG"
+
+    CONFIGS="$config" \
+    REVIN_MODE_POLICY=full_both_others_original \
+    LOG_ROOT="$LOG_BASE" \
+    bash scripts/final/DePatchTST/run_all_DePatchTST.sh >> "$RUNNER_LOG" 2>&1
+
+    echo "[$(date "+%F %T")] Finished $config" >> "$RUNNER_LOG"
+  done
+' _ "$LOG_BASE" </dev/null >/dev/null 2>&1 &
+
+SEQ_PID=$!
+echo "$SEQ_PID" > "$LOG_BASE/pids/sequential_runner.pid"
+echo "Started sequential runner (PID $SEQ_PID)"
+
+
+
+nohup bash -c '
+  set -e
+  LOG_BASE="$1"
+  for config in Full-cross-global; do
+    RUNNER_LOG="$LOG_BASE/runner_logs/${config}.log"
+    echo "[$(date "+%F %T")] Starting $config..." >> "$RUNNER_LOG"
+
+    CONFIGS="$config" \
+    REVIN_MODE_POLICY=full_both_others_original \
+    LOG_ROOT="$LOG_BASE" \
+    bash scripts/final/DePatchTST/run_all_DePatchTST.sh >> "$RUNNER_LOG" 2>&1
+
+    echo "[$(date "+%F %T")] Finished $config" >> "$RUNNER_LOG"
+  done
+' _ "$LOG_BASE" </dev/null >/dev/null 2>&1 &
+
+SEQ_PID=$!
+echo "$SEQ_PID" > "$LOG_BASE/pids/sequential_runner.pid"
+echo "Started sequential runner (PID $SEQ_PID)"
+
+
+nohup bash -c '
+  set -e
+  LOG_BASE="$1"
+  for config in Full-cross-global+cal; do
+    RUNNER_LOG="$LOG_BASE/runner_logs/${config}.log"
+    echo "[$(date "+%F %T")] Starting $config..." >> "$RUNNER_LOG"
+
+    CONFIGS="$config" \
+    REVIN_MODE_POLICY=full_both_others_original \
+    LOG_ROOT="$LOG_BASE" \
+    bash scripts/final/DePatchTST/run_all_DePatchTST.sh >> "$RUNNER_LOG" 2>&1
+
+    echo "[$(date "+%F %T")] Finished $config" >> "$RUNNER_LOG"
+  done
+' _ "$LOG_BASE" </dev/null >/dev/null 2>&1 &
+
+SEQ_PID=$!
+echo "$SEQ_PID" > "$LOG_BASE/pids/sequential_runner.pid"
+echo "Started sequential runner (PID $SEQ_PID)"
+
+
+
+LOG_BASE="$PWD/logs/DeTimeXer/rerun"
+mkdir -p "$LOG_BASE/runner_logs" "$LOG_BASE/pids"
+
+RUNNER_LOG="$LOG_BASE/runner_logs/run_all_DeTimeXer.log"
+
+nohup env CONFIGS="Full Full-cal" LOG_ROOT="$LOG_BASE/results" \
+  bash scripts/final/DeTimeXer/run_all_DeTimeXer.sh \
+  >"$RUNNER_LOG" 2>&1 </dev/null &
+
+PID=$!
+printf '%s\n' "$PID" > "$LOG_BASE/pids/run_all_DeTimeXer.pid"
+echo "Started PID=$PID"
+echo "Runner log: $RUNNER_LOG"
+echo "Results: $LOG_BASE/results"
+
+
+
+
+
+
+LOG_BASE=logs/DePatchTST/rerun
+SEQ_PID=$(cat "$LOG_BASE/pids/sequential_runner.pid")
+
+# 1. Gửi SIGTERM để dừng êm trước
+kill -TERM -- "-$SEQ_PID" 2>/dev/null || kill -TERM "$SEQ_PID" 2>/dev/null
+
+# 2. Chờ vài giây; nếu vẫn còn tiến trình sống thì ép dừng bằng SIGKILL
+sleep 3
+kill -KILL -- "-$SEQ_PID" 2>/dev/null || true
+
+# 3. Kiểm tra lại
+ps -ef | grep -E "run_all_DePatchTST\.sh|DePatchTST" | grep -v grep

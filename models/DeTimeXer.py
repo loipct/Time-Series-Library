@@ -211,8 +211,8 @@ class Model(nn.Module):
         if self.revin_mode not in ["preRevIN", "onlyRevINTrend"]:
             raise ValueError(f"Unsupported revin_mode: {self.revin_mode}. Choose from ['preRevIN', 'onlyRevINTrend']")
 
-        master_time = getattr(configs, "use_time_features", True)
-        self.use_trend_time = master_time and getattr(configs, "use_trend_time", True)
+        self.use_time_features = getattr(configs, "use_time_features", True)
+        self.use_trend_time = self.use_time_features and getattr(configs, "use_trend_time", True)
         self.use_future_cal = getattr(configs, "use_future_cal", True)
         self.trend_time_idx = getattr(configs, "trend_time_idx", [1, 2])
         trend_dim = len(self.trend_time_idx)
@@ -299,6 +299,7 @@ class Model(nn.Module):
 
     def forecast_full(self, x_enc, x_mark_enc, x_dec, x_mark_dec):
         cal_feat, future_cal_feat = None, None
+        seasonal_marks = x_mark_enc if self.use_time_features else None
         if self.use_trend_time:
             if x_mark_enc is not None:
                 cal_feat = x_mark_enc[:, :, self.trend_time_idx]
@@ -309,7 +310,7 @@ class Model(nn.Module):
             x_norm, mean, std = self._norm(x_enc)
             seasonal_part, trend_part = self.decomp(x_norm)
             
-            seasonal_out = self._seasonal_backbone(seasonal_part, x_mark_enc)
+            seasonal_out = self._seasonal_backbone(seasonal_part, seasonal_marks)
             
             # Chỉ lấy biến mục tiêu cho nhánh Trend CI khi MS
             if self.features == 'MS':
@@ -334,7 +335,7 @@ class Model(nn.Module):
             trend_norm, mean, std = self._norm(trend_in)
             trend_out = self.trend_module(trend_norm, cal_feat=cal_feat, future_cal_feat=future_cal_feat) * std + mean
             
-            seasonal_out = self._seasonal_backbone(seasonal_part, x_mark_enc)
+            seasonal_out = self._seasonal_backbone(seasonal_part, seasonal_marks)
             
             dec_out = seasonal_out + trend_out
             return dec_out
