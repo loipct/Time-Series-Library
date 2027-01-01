@@ -949,7 +949,23 @@ class Model(nn.Module):
             # print(f"seasonal_out shape: {seasonal_out.shape}, trend_out shape: {trend_out.shape}")
             return seasonal_out + trend_out
 
+        if self.revin_mode == "bothRevIN":
+            seasonal_part, trend_part = self.decomp(x_enc)
+
+            seasonal_norm, s_mean, s_std = self._norm(seasonal_part)
+            seasonal_out = (
+                self._seasonal_backbone(seasonal_norm, x_mark_enc, x_mark_dec) * s_std + s_mean
+            )
+
+            trend_norm, t_mean, t_std = self._norm(trend_part)
+            trend_out = (
+                self.trend_module(trend_norm, cal_feat=cal_feat, future_cal_feat=future_cal_feat) * t_std + t_mean
+            )
+            return seasonal_out + trend_out
+
         raise ValueError(f"Unsupported revin_mode: {self.revin_mode}")
+
+
 
     def forward(self, x_enc, x_mark_enc, x_dec, x_mark_dec, mask=None):
         if self.task_name in ["long_term_forecast", "short_term_forecast"]:
