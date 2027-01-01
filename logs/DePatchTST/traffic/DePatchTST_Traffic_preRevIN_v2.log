@@ -560,3 +560,51 @@ Validation loss decreased (0.413993 --> 0.389917).  Saving model ...
 Updating learning rate to 0.000125
 	iters: 100, epoch: 4 | loss: 0.3134542
 	speed: 0.9414s/iter; left time: 4849.1229s
+	iters: 200, epoch: 4 | loss: 0.2678016
+	speed: 0.4144s/iter; left time: 2093.0399s
+	iters: 300, epoch: 4 | loss: 0.2734019
+	speed: 0.4144s/iter; left time: 2051.6130s
+	iters: 400, epoch: 4 | loss: 0.2889476
+	speed: 0.4141s/iter; left time: 2008.9433s
+	iters: 500, epoch: 4 | loss: 0.2786270
+	speed: 0.4131s/iter; left time: 1962.8685s
+	iters: 600, epoch: 4 | loss: 0.2952865
+	speed: 0.4133s/iter; left time: 1922.2333s
+	iters: 700, epoch: 4 | loss: 0.2774273
+	speed: 0.4138s/iter; left time: 1883.2977s
+Epoch: 4 cost time: 310.3566720485687
+Epoch: 4, Steps: 750 | Train Loss: 0.2790522 Vali Loss: 0.3803072 Test Loss: 0.4534648
+Validation loss decreased (0.389917 --> 0.380307).  Saving model ...
+Updating learning rate to 6.25e-05
+	iters: 100, epoch: 5 | loss: 0.2718930
+	speed: 0.9413s/iter; left time: 4142.4695s
+	iters: 200, epoch: 5 | loss: 0.2590755
+	speed: 0.4144s/iter; left time: 1782.1551s
+	iters: 300, epoch: 5 | loss: 0.3098432
+	speed: 0.4146s/iter; left time: 1741.9202s
+	iters: 400, epoch: 5 | loss: 0.2676251
+	speed: 0.4148s/iter; left time: 1700.9571s
+	iters: 500, epoch: 5 | loss: 0.2659585
+	speed: 0.4146s/iter; left time: 1658.8231s
+	iters: 600, epoch: 5 | loss: 0.2529579
+	speed: 0.4148s/iter; left time: 1618.3183s
+	iters: 700, epoch: 5 | loss: 0.2979549
+	speed: 0.4150s/iter; left time: 1577.5275s
+Epoch: 5 cost time: 310.90975403785706
+Epoch: 5, Steps: 750 | Train Loss: 0.2729984 Vali Loss: 0.3771538 Test Loss: 0.4533789
+Validation loss decreased (0.380307 --> 0.377154).  Saving model ...
+Updating learning rate to 3.125e-05
+	iters: 100, epoch: 6 | loss: 0.2870970
+	speed: 0.9438s/iter; left time: 3445.9219s
+	iters: 200, epoch: 6 | loss: 0.2720745
+	speed: 0.4152s/iter; left time: 1474.3455s
+	iters: 300, epoch: 6 | loss: 0.2637587
+	speed: 0.4154s/iter; left time: 1433.6318s
+	iters: 400, epoch: 6 | loss: 0.2790512
+	speed: 0.4153s/iter; left time: 1391.7376s
+	iters: 500, epoch: 6 | loss: 0.2663837
+	speed: 0.4156s/iter; left time: 1351.2338s
+	iters: 600, epoch: 6 | loss: 0.2442372
+	speed: 0.4159s/iter; left time: 1310.3822s
+	iters: 700, epoch: 6 | loss: 0.2657987
+	speed: 0.4157s/iter; left time: 1268.3860s
