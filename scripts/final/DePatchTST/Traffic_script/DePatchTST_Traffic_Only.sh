@@ -27,12 +27,11 @@ python -u run.py \
   --batch_size 16 \
   --learning_rate 0.0005 \
   --dropout 0.1 \
-  --revin_mode "preRevIN"\
+  --revin_mode "onlyRevINTrend"\
   --patch_len 24\
   --stride 24\
   --itr 1
-
-
+  
 
 python -u run.py \
   --task_name long_term_forecast \
@@ -59,7 +58,7 @@ python -u run.py \
   --batch_size 16 \
   --learning_rate 0.0005 \
   --dropout 0.1 \
-  --revin_mode "preRevIN"\
+  --revin_mode "onlyRevINTrend"\
   --patch_len 24\
   --stride 24\
   --itr 1
@@ -89,7 +88,7 @@ python -u run.py \
   --batch_size 16 \
   --learning_rate 0.0005 \
   --dropout 0.1 \
-  --revin_mode "preRevIN"\
+  --revin_mode "onlyRevINTrend"\
   --patch_len 24\
   --stride 24\
   --itr 1
@@ -119,7 +118,7 @@ python -u run.py \
   --batch_size 16 \
   --learning_rate 0.0005 \
   --dropout 0.1 \
-  --revin_mode "preRevIN"\
+  --revin_mode "onlyRevINTrend"\
   --patch_len 24\
   --stride 24\
   --itr 1
