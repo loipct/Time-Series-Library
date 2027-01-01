@@ -179,3 +179,9 @@ Validation loss decreased (inf --> 0.436160).  Saving model ...
 Updating learning rate to 0.0005
 	iters: 100, epoch: 2 | loss: 0.3091005
 	speed: 0.9525s/iter; left time: 6386.7149s
+	iters: 200, epoch: 2 | loss: 0.3120909
+	speed: 0.4098s/iter; left time: 2706.9972s
+	iters: 300, epoch: 2 | loss: 0.3457488
+	speed: 0.4098s/iter; left time: 2665.8466s
+	iters: 400, epoch: 2 | loss: 0.2970896
+	speed: 0.4098s/iter; left time: 2624.8323s
