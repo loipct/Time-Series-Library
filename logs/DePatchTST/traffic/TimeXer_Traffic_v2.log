@@ -234,3 +234,44 @@ Updating learning rate to 6.25e-05
 	speed: 0.4846s/iter; left time: 1638.4660s
 	iters: 500, epoch: 6 | loss: 0.2770386
 	speed: 0.4844s/iter; left time: 1589.2958s
+	iters: 600, epoch: 6 | loss: 0.3566204
+	speed: 0.4847s/iter; left time: 1541.8660s
+	iters: 700, epoch: 6 | loss: 0.3066739
+	speed: 0.4845s/iter; left time: 1492.8703s
+Epoch: 6 cost time: 366.17470955848694
+Epoch: 6, Steps: 756 | Train Loss: 0.3000506 Vali Loss: 0.3749059 Test Loss: 0.4294092
+Validation loss decreased (0.377521 --> 0.374906).  Saving model ...
+Updating learning rate to 3.125e-05
+	iters: 100, epoch: 7 | loss: 0.3149396
+	speed: 1.1227s/iter; left time: 3283.9139s
+	iters: 200, epoch: 7 | loss: 0.3114610
+	speed: 0.4841s/iter; left time: 1367.6042s
+	iters: 300, epoch: 7 | loss: 0.3005255
+	speed: 0.4842s/iter; left time: 1319.5717s
+	iters: 400, epoch: 7 | loss: 0.3172331
+	speed: 0.4839s/iter; left time: 1270.3031s
+	iters: 500, epoch: 7 | loss: 0.2915364
+	speed: 0.4840s/iter; left time: 1222.1488s
+	iters: 600, epoch: 7 | loss: 0.3255001
+	speed: 0.4840s/iter; left time: 1173.7858s
+	iters: 700, epoch: 7 | loss: 0.2790469
+	speed: 0.4844s/iter; left time: 1126.2130s
+Epoch: 7 cost time: 365.87669706344604
+Epoch: 7, Steps: 756 | Train Loss: 0.2977374 Vali Loss: 0.3736314 Test Loss: 0.4290983
+Validation loss decreased (0.374906 --> 0.373631).  Saving model ...
+Updating learning rate to 1.5625e-05
+	iters: 100, epoch: 8 | loss: 0.2984354
+	speed: 1.1226s/iter; left time: 2434.8505s
+	iters: 200, epoch: 8 | loss: 0.2874709
+	speed: 0.4844s/iter; left time: 1002.2096s
+	iters: 300, epoch: 8 | loss: 0.2813072
+	speed: 0.4843s/iter; left time: 953.5031s
+	iters: 400, epoch: 8 | loss: 0.2804994
+	speed: 0.4842s/iter; left time: 905.0116s
+	iters: 500, epoch: 8 | loss: 0.2718791
+	speed: 0.4843s/iter; left time: 856.6909s
+	iters: 600, epoch: 8 | loss: 0.2951345
+	speed: 0.4843s/iter; left time: 808.3675s
+	iters: 700, epoch: 8 | loss: 0.2913392
+	speed: 0.4844s/iter; left time: 760.0494s
+Epoch: 8 cost time: 365.98943996429443
