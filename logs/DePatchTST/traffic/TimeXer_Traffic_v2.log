@@ -275,3 +275,182 @@ Updating learning rate to 1.5625e-05
 	iters: 700, epoch: 8 | loss: 0.2913392
 	speed: 0.4844s/iter; left time: 760.0494s
 Epoch: 8 cost time: 365.98943996429443
+Epoch: 8, Steps: 756 | Train Loss: 0.2965031 Vali Loss: 0.3729731 Test Loss: 0.4286882
+Validation loss decreased (0.373631 --> 0.372973).  Saving model ...
+Updating learning rate to 7.8125e-06
+	iters: 100, epoch: 9 | loss: 0.3000445
+	speed: 1.1223s/iter; left time: 1585.7517s
+	iters: 200, epoch: 9 | loss: 0.2972810
+	speed: 0.4843s/iter; left time: 635.8784s
+	iters: 300, epoch: 9 | loss: 0.3357500
+	speed: 0.4844s/iter; left time: 587.5529s
+	iters: 400, epoch: 9 | loss: 0.3306200
+	speed: 0.4845s/iter; left time: 539.2086s
+	iters: 500, epoch: 9 | loss: 0.3262559
+	speed: 0.4844s/iter; left time: 490.6972s
+	iters: 600, epoch: 9 | loss: 0.3036365
+	speed: 0.4844s/iter; left time: 442.2418s
+	iters: 700, epoch: 9 | loss: 0.3114979
+	speed: 0.4843s/iter; left time: 393.7231s
+Epoch: 9 cost time: 366.02531576156616
+Epoch: 9, Steps: 756 | Train Loss: 0.2958161 Vali Loss: 0.3739435 Test Loss: 0.4290308
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 3.90625e-06
+	iters: 100, epoch: 10 | loss: 0.2953930
+	speed: 1.1216s/iter; left time: 736.9027s
+	iters: 200, epoch: 10 | loss: 0.2950241
+	speed: 0.4843s/iter; left time: 269.7489s
+	iters: 300, epoch: 10 | loss: 0.3017443
+	speed: 0.4844s/iter; left time: 221.3679s
+	iters: 400, epoch: 10 | loss: 0.3147839
+	speed: 0.4843s/iter; left time: 172.9039s
+	iters: 500, epoch: 10 | loss: 0.2810569
+	speed: 0.4842s/iter; left time: 124.4510s
+	iters: 600, epoch: 10 | loss: 0.3046104
+	speed: 0.4843s/iter; left time: 76.0417s
+	iters: 700, epoch: 10 | loss: 0.2933682
+	speed: 0.4844s/iter; left time: 27.6136s
+Epoch: 10 cost time: 365.95592284202576
+Epoch: 10, Steps: 756 | Train Loss: 0.2954782 Vali Loss: 0.3732806 Test Loss: 0.4277820
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 1.953125e-06
+>>>>>>>testing : long_term_forecast_traffic_96_96_TimeXer_custom_ftM_sl96_ll48_pl96_dm512_nh8_el3_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 3413
+test shape: (3413, 96, 862) (3413, 96, 862)
+test shape: (3413, 96, 862) (3413, 96, 862)
+mse:0.42927345633506775, mae:0.27143749594688416, dtw:Not calculated
+Using GPU
+Args in experiment:
+[1mBasic Config[0m
+  Task Name:          long_term_forecast  Is Training:        1                   
+  Model ID:           traffic_96_192      Model:              TimeXer             
+
+[1mData Loader[0m
+  Data:               custom              Root Path:          ./dataset/traffic/  
+  Data Path:          traffic.csv         Features:           M                   
+  Target:             OT                  Freq:               h                   
+  Checkpoints:        ./checkpoints/      
+
+[1mForecasting Task[0m
+  Seq Len:            96                  Label Len:          48                  
+  Pred Len:           192                 Seasonal Patterns:  Monthly             
+  Inverse:            0                   
+
+[1mModel Parameters[0m
+  Top k:              5                   Num Kernels:        6                   
+  Enc In:             862                 Dec In:             862                 
+  C Out:              862                 d model:            512                 
+  n heads:            8                   e layers:           3                   
+  d layers:           1                   d FF:               512                 
+  Moving Avg:         25                  Factor:             3                   
+  Distil:             1                   Dropout:            0.1                 
+  Embed:              timeF               Activation:         gelu                
+
+[1mRun Parameters[0m
+  Num Workers:        10                  Itr:                1                   
+  Train Epochs:       10                  Batch Size:         16                  
+  Patience:           3                   Learning Rate:      0.001               
+  Des:                Exp                 Loss:               MSE                 
+  Lradj:              type1               Use Amp:            0                   
+
+[1mGPU[0m
+  Use GPU:            1                   GPU:                0                   
+  Use Multi GPU:      0                   Devices:            0,1,2,3             
+
+[1mDe-stationary Projector Params[0m
+  P Hidden Dims:      128, 128            P Hidden Layers:    2                   
+
+Use GPU: cuda:0
+🚀 Lazy Loading: TimeXer ...
+Total params: 9,077,440
+Trainable params: 9,077,440
+en_embedding.glb_token: 441,344
+en_embedding.value_embedding.weight: 8,192
+ex_embedding.value_embedding.weight: 49,152
+ex_embedding.value_embedding.bias: 512
+encoder.layers.0.self_attention.query_projection.weight: 262,144
+encoder.layers.0.self_attention.query_projection.bias: 512
+encoder.layers.0.self_attention.key_projection.weight: 262,144
+encoder.layers.0.self_attention.key_projection.bias: 512
+encoder.layers.0.self_attention.value_projection.weight: 262,144
+encoder.layers.0.self_attention.value_projection.bias: 512
+encoder.layers.0.self_attention.out_projection.weight: 262,144
+encoder.layers.0.self_attention.out_projection.bias: 512
+encoder.layers.0.cross_attention.query_projection.weight: 262,144
+encoder.layers.0.cross_attention.query_projection.bias: 512
+encoder.layers.0.cross_attention.key_projection.weight: 262,144
+encoder.layers.0.cross_attention.key_projection.bias: 512
+encoder.layers.0.cross_attention.value_projection.weight: 262,144
+encoder.layers.0.cross_attention.value_projection.bias: 512
+encoder.layers.0.cross_attention.out_projection.weight: 262,144
+encoder.layers.0.cross_attention.out_projection.bias: 512
+encoder.layers.0.conv1.weight: 262,144
+encoder.layers.0.conv1.bias: 512
+encoder.layers.0.conv2.weight: 262,144
+encoder.layers.0.conv2.bias: 512
+encoder.layers.0.norm1.weight: 512
+encoder.layers.0.norm1.bias: 512
+encoder.layers.0.norm2.weight: 512
+encoder.layers.0.norm2.bias: 512
+encoder.layers.0.norm3.weight: 512
+encoder.layers.0.norm3.bias: 512
+encoder.layers.1.self_attention.query_projection.weight: 262,144
+encoder.layers.1.self_attention.query_projection.bias: 512
+encoder.layers.1.self_attention.key_projection.weight: 262,144
+encoder.layers.1.self_attention.key_projection.bias: 512
+encoder.layers.1.self_attention.value_projection.weight: 262,144
+encoder.layers.1.self_attention.value_projection.bias: 512
+encoder.layers.1.self_attention.out_projection.weight: 262,144
+encoder.layers.1.self_attention.out_projection.bias: 512
+encoder.layers.1.cross_attention.query_projection.weight: 262,144
+encoder.layers.1.cross_attention.query_projection.bias: 512
+encoder.layers.1.cross_attention.key_projection.weight: 262,144
+encoder.layers.1.cross_attention.key_projection.bias: 512
+encoder.layers.1.cross_attention.value_projection.weight: 262,144
+encoder.layers.1.cross_attention.value_projection.bias: 512
+encoder.layers.1.cross_attention.out_projection.weight: 262,144
+encoder.layers.1.cross_attention.out_projection.bias: 512
+encoder.layers.1.conv1.weight: 262,144
+encoder.layers.1.conv1.bias: 512
+encoder.layers.1.conv2.weight: 262,144
+encoder.layers.1.conv2.bias: 512
+encoder.layers.1.norm1.weight: 512
+encoder.layers.1.norm1.bias: 512
+encoder.layers.1.norm2.weight: 512
+encoder.layers.1.norm2.bias: 512
+encoder.layers.1.norm3.weight: 512
+encoder.layers.1.norm3.bias: 512
+encoder.layers.2.self_attention.query_projection.weight: 262,144
+encoder.layers.2.self_attention.query_projection.bias: 512
+encoder.layers.2.self_attention.key_projection.weight: 262,144
+encoder.layers.2.self_attention.key_projection.bias: 512
+encoder.layers.2.self_attention.value_projection.weight: 262,144
+encoder.layers.2.self_attention.value_projection.bias: 512
+encoder.layers.2.self_attention.out_projection.weight: 262,144
+encoder.layers.2.self_attention.out_projection.bias: 512
+encoder.layers.2.cross_attention.query_projection.weight: 262,144
+encoder.layers.2.cross_attention.query_projection.bias: 512
+encoder.layers.2.cross_attention.key_projection.weight: 262,144
+encoder.layers.2.cross_attention.key_projection.bias: 512
+encoder.layers.2.cross_attention.value_projection.weight: 262,144
+encoder.layers.2.cross_attention.value_projection.bias: 512
+encoder.layers.2.cross_attention.out_projection.weight: 262,144
+encoder.layers.2.cross_attention.out_projection.bias: 512
+encoder.layers.2.conv1.weight: 262,144
+encoder.layers.2.conv1.bias: 512
+encoder.layers.2.conv2.weight: 262,144
+encoder.layers.2.conv2.bias: 512
+encoder.layers.2.norm1.weight: 512
+encoder.layers.2.norm1.bias: 512
+encoder.layers.2.norm2.weight: 512
+encoder.layers.2.norm2.bias: 512
+encoder.layers.2.norm3.weight: 512
+encoder.layers.2.norm3.bias: 512
+encoder.norm.weight: 512
+encoder.norm.bias: 512
+head.linear.weight: 688,128
+head.linear.bias: 192
+>>>>>>>start training : long_term_forecast_traffic_96_192_TimeXer_custom_ftM_sl96_ll48_pl192_dm512_nh8_el3_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 11993
+val 1565
+test 3317
