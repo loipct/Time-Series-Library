@@ -1308,3 +1308,22 @@ Updating learning rate to 1.953125e-06
 	speed: 0.6357s/iter; left time: 392.8412s
 	iters: 200, epoch: 10 | loss: 0.2976575
 	speed: 0.3030s/iter; left time: 156.9682s
+	iters: 300, epoch: 10 | loss: 0.2946106
+	speed: 0.3033s/iter; left time: 126.7958s
+	iters: 400, epoch: 10 | loss: 0.3036984
+	speed: 0.3035s/iter; left time: 96.5002s
+	iters: 500, epoch: 10 | loss: 0.2923934
+	speed: 0.3035s/iter; left time: 66.1533s
+	iters: 600, epoch: 10 | loss: 0.3222721
+	speed: 0.3034s/iter; left time: 35.7991s
+	iters: 700, epoch: 10 | loss: 0.2897840
+	speed: 0.3036s/iter; left time: 5.4643s
+Epoch: 10 cost time: 217.54349446296692
+Epoch: 10, Steps: 717 | Train Loss: 0.2947314 Vali Loss: 0.4363518 Test Loss: 0.5109905
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 9.765625e-07
+>>>>>>>testing : long_term_forecast_traffic_96_720_DePatchTST_custom_ftM_sl96_ll48_pl720_dm512_nh8_el2_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_test_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2789
+test shape: (2789, 720, 862) (2789, 720, 862)
+test shape: (2789, 720, 862) (2789, 720, 862)
+mse:0.5113438963890076, mae:0.3161877691745758, dtw:Not calculated
