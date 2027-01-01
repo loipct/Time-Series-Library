@@ -209,3 +209,51 @@ Updating learning rate to 0.00025
 	speed: 0.4098s/iter; left time: 2233.0890s
 	iters: 700, epoch: 3 | loss: 0.2833686
 	speed: 0.4098s/iter; left time: 2192.1874s
+Epoch: 3 cost time: 309.7642767429352
+Epoch: 3, Steps: 756 | Train Loss: 0.2926148 Vali Loss: 0.3967331 Test Loss: 0.4541340
+Validation loss decreased (0.416982 --> 0.396733).  Saving model ...
+Updating learning rate to 0.000125
+	iters: 100, epoch: 4 | loss: 0.3252147
+	speed: 0.9538s/iter; left time: 4953.1102s
+	iters: 200, epoch: 4 | loss: 0.2635610
+	speed: 0.4100s/iter; left time: 2087.9835s
+	iters: 300, epoch: 4 | loss: 0.2493566
+	speed: 0.4100s/iter; left time: 2046.9433s
+	iters: 400, epoch: 4 | loss: 0.2815323
+	speed: 0.4099s/iter; left time: 2005.7514s
+	iters: 500, epoch: 4 | loss: 0.2726678
+	speed: 0.4100s/iter; left time: 1965.0764s
+	iters: 600, epoch: 4 | loss: 0.2913863
+	speed: 0.4099s/iter; left time: 1923.6417s
+	iters: 700, epoch: 4 | loss: 0.2724559
+	speed: 0.4100s/iter; left time: 1882.9877s
+Epoch: 4 cost time: 309.8457314968109
+Epoch: 4, Steps: 756 | Train Loss: 0.2786979 Vali Loss: 0.3819070 Test Loss: 0.4414825
+Validation loss decreased (0.396733 --> 0.381907).  Saving model ...
+Updating learning rate to 6.25e-05
+	iters: 100, epoch: 5 | loss: 0.2582452
+	speed: 0.9528s/iter; left time: 4227.3902s
+	iters: 200, epoch: 5 | loss: 0.2699678
+	speed: 0.4099s/iter; left time: 1777.6334s
+	iters: 300, epoch: 5 | loss: 0.2566338
+	speed: 0.4099s/iter; left time: 1736.8122s
+	iters: 400, epoch: 5 | loss: 0.2702677
+	speed: 0.4098s/iter; left time: 1695.4305s
+	iters: 500, epoch: 5 | loss: 0.2783260
+	speed: 0.4099s/iter; left time: 1654.7675s
+	iters: 600, epoch: 5 | loss: 0.2377452
+	speed: 0.4099s/iter; left time: 1613.7596s
+	iters: 700, epoch: 5 | loss: 0.2682168
+	speed: 0.4099s/iter; left time: 1572.6335s
+Epoch: 5 cost time: 309.8100657463074
+Epoch: 5, Steps: 756 | Train Loss: 0.2718779 Vali Loss: 0.3749106 Test Loss: 0.4293112
+Validation loss decreased (0.381907 --> 0.374911).  Saving model ...
+Updating learning rate to 3.125e-05
+	iters: 100, epoch: 6 | loss: 0.2617005
+	speed: 0.9530s/iter; left time: 3507.8101s
+	iters: 200, epoch: 6 | loss: 0.2705202
+	speed: 0.4099s/iter; left time: 1467.9651s
+	iters: 300, epoch: 6 | loss: 0.2766278
+	speed: 0.4099s/iter; left time: 1426.8545s
+	iters: 400, epoch: 6 | loss: 0.2833149
+	speed: 0.4099s/iter; left time: 1385.7063s
