@@ -333,3 +333,14 @@ Updating learning rate to 1.953125e-06
 	speed: 0.2999s/iter; left time: 75.2752s
 	iters: 600, epoch: 10 | loss: 0.2569557
 	speed: 0.2999s/iter; left time: 45.2844s
+	iters: 700, epoch: 10 | loss: 0.2742113
+	speed: 0.2997s/iter; left time: 15.2829s
+Epoch: 10 cost time: 224.91486501693726
+Epoch: 10, Steps: 750 | Train Loss: 0.2705202 Vali Loss: 0.3792107 Test Loss: 0.4461590
+Validation loss decreased (0.379500 --> 0.379211).  Saving model ...
+Updating learning rate to 9.765625e-07
+>>>>>>>testing : long_term_forecast_traffic_96_192_DePatchTST_custom_ftM_sl96_ll48_pl192_dm512_nh8_el3_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_test_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 3317
+test shape: (3317, 192, 862) (3317, 192, 862)
+test shape: (3317, 192, 862) (3317, 192, 862)
+mse:0.44640907645225525, mae:0.2854929268360138, dtw:Not calculated
