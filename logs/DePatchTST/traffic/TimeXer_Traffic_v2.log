@@ -1126,3 +1126,65 @@ Updating learning rate to 3.125e-05
 	speed: 0.3483s/iter; left time: 825.0492s
 	iters: 600, epoch: 7 | loss: 0.3315487
 	speed: 0.3480s/iter; left time: 789.5277s
+	iters: 700, epoch: 7 | loss: 0.3475745
+	speed: 0.3482s/iter; left time: 755.1410s
+Epoch: 7 cost time: 249.57046818733215
+Epoch: 7, Steps: 717 | Train Loss: 0.3372845 Vali Loss: 0.4364388 Test Loss: 0.5203026
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 1.5625e-05
+	iters: 100, epoch: 8 | loss: 0.3309724
+	speed: 0.7074s/iter; left time: 1451.5595s
+	iters: 200, epoch: 8 | loss: 0.3390969
+	speed: 0.3480s/iter; left time: 679.3677s
+	iters: 300, epoch: 8 | loss: 0.3422233
+	speed: 0.3481s/iter; left time: 644.6296s
+	iters: 400, epoch: 8 | loss: 0.3347707
+	speed: 0.3482s/iter; left time: 610.0998s
+	iters: 500, epoch: 8 | loss: 0.3416868
+	speed: 0.3484s/iter; left time: 575.5560s
+	iters: 600, epoch: 8 | loss: 0.3460740
+	speed: 0.3485s/iter; left time: 540.8299s
+	iters: 700, epoch: 8 | loss: 0.3444934
+	speed: 0.3483s/iter; left time: 505.6682s
+Epoch: 8 cost time: 249.66070079803467
+Epoch: 8, Steps: 717 | Train Loss: 0.3364270 Vali Loss: 0.4357296 Test Loss: 0.5175923
+Validation loss decreased (0.436046 --> 0.435730).  Saving model ...
+Updating learning rate to 7.8125e-06
+	iters: 100, epoch: 9 | loss: 0.3368087
+	speed: 0.7068s/iter; left time: 943.5270s
+	iters: 200, epoch: 9 | loss: 0.3401990
+	speed: 0.3480s/iter; left time: 429.8037s
+	iters: 300, epoch: 9 | loss: 0.3358701
+	speed: 0.3479s/iter; left time: 394.8698s
+	iters: 400, epoch: 9 | loss: 0.3308583
+	speed: 0.3482s/iter; left time: 360.4379s
+	iters: 500, epoch: 9 | loss: 0.3371397
+	speed: 0.3481s/iter; left time: 325.5032s
+	iters: 600, epoch: 9 | loss: 0.3444188
+	speed: 0.3482s/iter; left time: 290.7451s
+	iters: 700, epoch: 9 | loss: 0.3440806
+	speed: 0.3481s/iter; left time: 255.8876s
+Epoch: 9 cost time: 249.57031345367432
+Epoch: 9, Steps: 717 | Train Loss: 0.3360369 Vali Loss: 0.4348607 Test Loss: 0.5155781
+Validation loss decreased (0.435730 --> 0.434861).  Saving model ...
+Updating learning rate to 3.90625e-06
+	iters: 100, epoch: 10 | loss: 0.3442060
+	speed: 0.7067s/iter; left time: 436.7618s
+	iters: 200, epoch: 10 | loss: 0.3395991
+	speed: 0.3480s/iter; left time: 180.2798s
+	iters: 300, epoch: 10 | loss: 0.3315516
+	speed: 0.3482s/iter; left time: 145.5544s
+	iters: 400, epoch: 10 | loss: 0.3324459
+	speed: 0.3482s/iter; left time: 110.7279s
+	iters: 500, epoch: 10 | loss: 0.3374931
+	speed: 0.3482s/iter; left time: 75.9076s
+	iters: 600, epoch: 10 | loss: 0.3345402
+	speed: 0.3482s/iter; left time: 41.0837s
+	iters: 700, epoch: 10 | loss: 0.3459756
+	speed: 0.3483s/iter; left time: 6.2690s
+Epoch: 10 cost time: 249.61032891273499
+Epoch: 10, Steps: 717 | Train Loss: 0.3357264 Vali Loss: 0.4351281 Test Loss: 0.5161498
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 1.953125e-06
+>>>>>>>testing : long_term_forecast_traffic_96_720_TimeXer_custom_ftM_sl96_ll48_pl720_dm512_nh8_el2_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2789
