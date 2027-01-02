@@ -56,7 +56,7 @@ python -u run.py \
   --trend_time_idx 1 2\
   --n_heads 8 \
   --batch_size 16 \
-  --learning_rate 0.0005 \
+  --learning_rate 0.001\
   --dropout 0.1 \
   --revin_mode "preRevIN"\
   --patch_len 96\
