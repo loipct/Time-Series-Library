@@ -1,0 +1,1193 @@
+nohup: ignoring input
+Using GPU
+Args in experiment:
+[1mBasic Config[0m
+  Task Name:          long_term_forecast  Is Training:        1                   
+  Model ID:           traffic_96_96       Model:              TimeXer             
+
+[1mData Loader[0m
+  Data:               custom              Root Path:          ./dataset/traffic/  
+  Data Path:          traffic.csv         Features:           M                   
+  Target:             OT                  Freq:               h                   
+  Checkpoints:        ./checkpoints/      
+
+[1mForecasting Task[0m
+  Seq Len:            96                  Label Len:          48                  
+  Pred Len:           96                  Seasonal Patterns:  Monthly             
+  Inverse:            0                   
+
+[1mModel Parameters[0m
+  Top k:              5                   Num Kernels:        6                   
+  Enc In:             862                 Dec In:             862                 
+  C Out:              862                 d model:            512                 
+  n heads:            8                   e layers:           3                   
+  d layers:           1                   d FF:               512                 
+  Moving Avg:         25                  Factor:             3                   
+  Distil:             1                   Dropout:            0.1                 
+  Embed:              timeF               Activation:         gelu                
+
+[1mRun Parameters[0m
+  Num Workers:        10                  Itr:                1                   
+  Train Epochs:       10                  Batch Size:         16                  
+  Patience:           3                   Learning Rate:      0.001               
+  Des:                Exp                 Loss:               MSE                 
+  Lradj:              type1               Use Amp:            0                   
+
+[1mGPU[0m
+  Use GPU:            1                   GPU:                0                   
+  Use Multi GPU:      0                   Devices:            0,1,2,3             
+
+[1mDe-stationary Projector Params[0m
+  P Hidden Dims:      128, 128            P Hidden Layers:    2                   
+
+Use GPU: cuda:0
+🚀 Lazy Loading: TimeXer ...
+Total params: 8,733,280
+Trainable params: 8,733,280
+en_embedding.glb_token: 441,344
+en_embedding.value_embedding.weight: 8,192
+ex_embedding.value_embedding.weight: 49,152
+ex_embedding.value_embedding.bias: 512
+encoder.layers.0.self_attention.query_projection.weight: 262,144
+encoder.layers.0.self_attention.query_projection.bias: 512
+encoder.layers.0.self_attention.key_projection.weight: 262,144
+encoder.layers.0.self_attention.key_projection.bias: 512
+encoder.layers.0.self_attention.value_projection.weight: 262,144
+encoder.layers.0.self_attention.value_projection.bias: 512
+encoder.layers.0.self_attention.out_projection.weight: 262,144
+encoder.layers.0.self_attention.out_projection.bias: 512
+encoder.layers.0.cross_attention.query_projection.weight: 262,144
+encoder.layers.0.cross_attention.query_projection.bias: 512
+encoder.layers.0.cross_attention.key_projection.weight: 262,144
+encoder.layers.0.cross_attention.key_projection.bias: 512
+encoder.layers.0.cross_attention.value_projection.weight: 262,144
+encoder.layers.0.cross_attention.value_projection.bias: 512
+encoder.layers.0.cross_attention.out_projection.weight: 262,144
+encoder.layers.0.cross_attention.out_projection.bias: 512
+encoder.layers.0.conv1.weight: 262,144
+encoder.layers.0.conv1.bias: 512
+encoder.layers.0.conv2.weight: 262,144
+encoder.layers.0.conv2.bias: 512
+encoder.layers.0.norm1.weight: 512
+encoder.layers.0.norm1.bias: 512
+encoder.layers.0.norm2.weight: 512
+encoder.layers.0.norm2.bias: 512
+encoder.layers.0.norm3.weight: 512
+encoder.layers.0.norm3.bias: 512
+encoder.layers.1.self_attention.query_projection.weight: 262,144
+encoder.layers.1.self_attention.query_projection.bias: 512
+encoder.layers.1.self_attention.key_projection.weight: 262,144
+encoder.layers.1.self_attention.key_projection.bias: 512
+encoder.layers.1.self_attention.value_projection.weight: 262,144
+encoder.layers.1.self_attention.value_projection.bias: 512
+encoder.layers.1.self_attention.out_projection.weight: 262,144
+encoder.layers.1.self_attention.out_projection.bias: 512
+encoder.layers.1.cross_attention.query_projection.weight: 262,144
+encoder.layers.1.cross_attention.query_projection.bias: 512
+encoder.layers.1.cross_attention.key_projection.weight: 262,144
+encoder.layers.1.cross_attention.key_projection.bias: 512
+encoder.layers.1.cross_attention.value_projection.weight: 262,144
+encoder.layers.1.cross_attention.value_projection.bias: 512
+encoder.layers.1.cross_attention.out_projection.weight: 262,144
+encoder.layers.1.cross_attention.out_projection.bias: 512
+encoder.layers.1.conv1.weight: 262,144
+encoder.layers.1.conv1.bias: 512
+encoder.layers.1.conv2.weight: 262,144
+encoder.layers.1.conv2.bias: 512
+encoder.layers.1.norm1.weight: 512
+encoder.layers.1.norm1.bias: 512
+encoder.layers.1.norm2.weight: 512
+encoder.layers.1.norm2.bias: 512
+encoder.layers.1.norm3.weight: 512
+encoder.layers.1.norm3.bias: 512
+encoder.layers.2.self_attention.query_projection.weight: 262,144
+encoder.layers.2.self_attention.query_projection.bias: 512
+encoder.layers.2.self_attention.key_projection.weight: 262,144
+encoder.layers.2.self_attention.key_projection.bias: 512
+encoder.layers.2.self_attention.value_projection.weight: 262,144
+encoder.layers.2.self_attention.value_projection.bias: 512
+encoder.layers.2.self_attention.out_projection.weight: 262,144
+encoder.layers.2.self_attention.out_projection.bias: 512
+encoder.layers.2.cross_attention.query_projection.weight: 262,144
+encoder.layers.2.cross_attention.query_projection.bias: 512
+encoder.layers.2.cross_attention.key_projection.weight: 262,144
+encoder.layers.2.cross_attention.key_projection.bias: 512
+encoder.layers.2.cross_attention.value_projection.weight: 262,144
+encoder.layers.2.cross_attention.value_projection.bias: 512
+encoder.layers.2.cross_attention.out_projection.weight: 262,144
+encoder.layers.2.cross_attention.out_projection.bias: 512
+encoder.layers.2.conv1.weight: 262,144
+encoder.layers.2.conv1.bias: 512
+encoder.layers.2.conv2.weight: 262,144
+encoder.layers.2.conv2.bias: 512
+encoder.layers.2.norm1.weight: 512
+encoder.layers.2.norm1.bias: 512
+encoder.layers.2.norm2.weight: 512
+encoder.layers.2.norm2.bias: 512
+encoder.layers.2.norm3.weight: 512
+encoder.layers.2.norm3.bias: 512
+encoder.norm.weight: 512
+encoder.norm.bias: 512
+head.linear.weight: 344,064
+head.linear.bias: 96
+>>>>>>>start training : long_term_forecast_traffic_96_96_TimeXer_custom_ftM_sl96_ll48_pl96_dm512_nh8_el3_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 12089
+val 1661
+test 3413
+	iters: 100, epoch: 1 | loss: 0.4874096
+	speed: 0.4816s/iter; left time: 3593.0719s
+	iters: 200, epoch: 1 | loss: 0.3800805
+	speed: 0.4799s/iter; left time: 3532.3771s
+	iters: 300, epoch: 1 | loss: 0.4180324
+	speed: 0.4799s/iter; left time: 3484.6725s
+	iters: 400, epoch: 1 | loss: 0.4172692
+	speed: 0.4799s/iter; left time: 3436.2188s
+	iters: 500, epoch: 1 | loss: 0.3377283
+	speed: 0.4798s/iter; left time: 3388.1376s
+	iters: 600, epoch: 1 | loss: 0.3703903
+	speed: 0.4798s/iter; left time: 3340.1138s
+	iters: 700, epoch: 1 | loss: 0.3984734
+	speed: 0.4799s/iter; left time: 3292.3647s
+Epoch: 1 cost time: 362.95000648498535
+Epoch: 1, Steps: 756 | Train Loss: 0.4205015 Vali Loss: 0.4167186 Test Loss: 0.4873585
+Validation loss decreased (inf --> 0.416719).  Saving model ...
+Updating learning rate to 0.001
+	iters: 100, epoch: 2 | loss: 0.3683700
+	speed: 1.1165s/iter; left time: 7486.3397s
+	iters: 200, epoch: 2 | loss: 0.3637881
+	speed: 0.4828s/iter; left time: 3188.9117s
+	iters: 300, epoch: 2 | loss: 0.3291047
+	speed: 0.4823s/iter; left time: 3137.3289s
+	iters: 400, epoch: 2 | loss: 0.3584055
+	speed: 0.4832s/iter; left time: 3095.0036s
+	iters: 500, epoch: 2 | loss: 0.3475551
+	speed: 0.4830s/iter; left time: 3045.2865s
+	iters: 600, epoch: 2 | loss: 0.3298700
+	speed: 0.4833s/iter; left time: 2998.8037s
+	iters: 700, epoch: 2 | loss: 0.3435955
+	speed: 0.4832s/iter; left time: 2949.6427s
+Epoch: 2 cost time: 364.89346718788147
+Epoch: 2, Steps: 756 | Train Loss: 0.3428541 Vali Loss: 0.4018001 Test Loss: 0.4696282
+Validation loss decreased (0.416719 --> 0.401800).  Saving model ...
+Updating learning rate to 0.0005
+	iters: 100, epoch: 3 | loss: 0.2907035
+	speed: 1.1204s/iter; left time: 6665.5123s
+	iters: 200, epoch: 3 | loss: 0.2972524
+	speed: 0.4839s/iter; left time: 2830.3651s
+	iters: 300, epoch: 3 | loss: 0.3200069
+	speed: 0.4840s/iter; left time: 2782.3595s
+	iters: 400, epoch: 3 | loss: 0.3145415
+	speed: 0.4837s/iter; left time: 2732.3338s
+	iters: 500, epoch: 3 | loss: 0.3088631
+	speed: 0.4841s/iter; left time: 2686.1183s
+	iters: 600, epoch: 3 | loss: 0.3627454
+	speed: 0.4840s/iter; left time: 2637.4787s
+	iters: 700, epoch: 3 | loss: 0.3409014
+	speed: 0.4842s/iter; left time: 2590.1391s
+Epoch: 3 cost time: 365.6791777610779
+Epoch: 3, Steps: 756 | Train Loss: 0.3209864 Vali Loss: 0.3855625 Test Loss: 0.4417389
+Validation loss decreased (0.401800 --> 0.385562).  Saving model ...
+Updating learning rate to 0.00025
+	iters: 100, epoch: 4 | loss: 0.2918856
+	speed: 1.1229s/iter; left time: 5831.1820s
+	iters: 200, epoch: 4 | loss: 0.3360083
+	speed: 0.4842s/iter; left time: 2465.7995s
+	iters: 300, epoch: 4 | loss: 0.2924369
+	speed: 0.4843s/iter; left time: 2418.2049s
+	iters: 400, epoch: 4 | loss: 0.3101720
+	speed: 0.4842s/iter; left time: 2369.3400s
+	iters: 500, epoch: 4 | loss: 0.3056764
+	speed: 0.4843s/iter; left time: 2321.0244s
+	iters: 600, epoch: 4 | loss: 0.2960882
+	speed: 0.4843s/iter; left time: 2272.7035s
+	iters: 700, epoch: 4 | loss: 0.3221264
+	speed: 0.4844s/iter; left time: 2224.6613s
+Epoch: 4 cost time: 365.9610540866852
+Epoch: 4, Steps: 756 | Train Loss: 0.3102501 Vali Loss: 0.3795727 Test Loss: 0.4307322
+Validation loss decreased (0.385562 --> 0.379573).  Saving model ...
+Updating learning rate to 0.000125
+	iters: 100, epoch: 5 | loss: 0.2752821
+	speed: 1.1232s/iter; left time: 4983.4546s
+	iters: 200, epoch: 5 | loss: 0.3120694
+	speed: 0.4845s/iter; left time: 2101.3521s
+	iters: 300, epoch: 5 | loss: 0.3025059
+	speed: 0.4843s/iter; left time: 2051.8862s
+	iters: 400, epoch: 5 | loss: 0.2754582
+	speed: 0.4848s/iter; left time: 2005.4307s
+	iters: 500, epoch: 5 | loss: 0.2868526
+	speed: 0.4844s/iter; left time: 1955.6240s
+	iters: 600, epoch: 5 | loss: 0.2937683
+	speed: 0.4843s/iter; left time: 1906.5707s
+	iters: 700, epoch: 5 | loss: 0.2692803
+	speed: 0.4846s/iter; left time: 1859.4033s
+Epoch: 5 cost time: 366.0867283344269
+Epoch: 5, Steps: 756 | Train Loss: 0.3038607 Vali Loss: 0.3775212 Test Loss: 0.4326038
+Validation loss decreased (0.379573 --> 0.377521).  Saving model ...
+Updating learning rate to 6.25e-05
+	iters: 100, epoch: 6 | loss: 0.3529595
+	speed: 1.1226s/iter; left time: 4132.1072s
+	iters: 200, epoch: 6 | loss: 0.2797000
+	speed: 0.4846s/iter; left time: 1735.4338s
+	iters: 300, epoch: 6 | loss: 0.3027266
+	speed: 0.4847s/iter; left time: 1687.1891s
+	iters: 400, epoch: 6 | loss: 0.2981261
+	speed: 0.4846s/iter; left time: 1638.4660s
+	iters: 500, epoch: 6 | loss: 0.2770386
+	speed: 0.4844s/iter; left time: 1589.2958s
+	iters: 600, epoch: 6 | loss: 0.3566204
+	speed: 0.4847s/iter; left time: 1541.8660s
+	iters: 700, epoch: 6 | loss: 0.3066739
+	speed: 0.4845s/iter; left time: 1492.8703s
+Epoch: 6 cost time: 366.17470955848694
+Epoch: 6, Steps: 756 | Train Loss: 0.3000506 Vali Loss: 0.3749059 Test Loss: 0.4294092
+Validation loss decreased (0.377521 --> 0.374906).  Saving model ...
+Updating learning rate to 3.125e-05
+	iters: 100, epoch: 7 | loss: 0.3149396
+	speed: 1.1227s/iter; left time: 3283.9139s
+	iters: 200, epoch: 7 | loss: 0.3114610
+	speed: 0.4841s/iter; left time: 1367.6042s
+	iters: 300, epoch: 7 | loss: 0.3005255
+	speed: 0.4842s/iter; left time: 1319.5717s
+	iters: 400, epoch: 7 | loss: 0.3172331
+	speed: 0.4839s/iter; left time: 1270.3031s
+	iters: 500, epoch: 7 | loss: 0.2915364
+	speed: 0.4840s/iter; left time: 1222.1488s
+	iters: 600, epoch: 7 | loss: 0.3255001
+	speed: 0.4840s/iter; left time: 1173.7858s
+	iters: 700, epoch: 7 | loss: 0.2790469
+	speed: 0.4844s/iter; left time: 1126.2130s
+Epoch: 7 cost time: 365.87669706344604
+Epoch: 7, Steps: 756 | Train Loss: 0.2977374 Vali Loss: 0.3736314 Test Loss: 0.4290983
+Validation loss decreased (0.374906 --> 0.373631).  Saving model ...
+Updating learning rate to 1.5625e-05
+	iters: 100, epoch: 8 | loss: 0.2984354
+	speed: 1.1226s/iter; left time: 2434.8505s
+	iters: 200, epoch: 8 | loss: 0.2874709
+	speed: 0.4844s/iter; left time: 1002.2096s
+	iters: 300, epoch: 8 | loss: 0.2813072
+	speed: 0.4843s/iter; left time: 953.5031s
+	iters: 400, epoch: 8 | loss: 0.2804994
+	speed: 0.4842s/iter; left time: 905.0116s
+	iters: 500, epoch: 8 | loss: 0.2718791
+	speed: 0.4843s/iter; left time: 856.6909s
+	iters: 600, epoch: 8 | loss: 0.2951345
+	speed: 0.4843s/iter; left time: 808.3675s
+	iters: 700, epoch: 8 | loss: 0.2913392
+	speed: 0.4844s/iter; left time: 760.0494s
+Epoch: 8 cost time: 365.98943996429443
+Epoch: 8, Steps: 756 | Train Loss: 0.2965031 Vali Loss: 0.3729731 Test Loss: 0.4286882
+Validation loss decreased (0.373631 --> 0.372973).  Saving model ...
+Updating learning rate to 7.8125e-06
+	iters: 100, epoch: 9 | loss: 0.3000445
+	speed: 1.1223s/iter; left time: 1585.7517s
+	iters: 200, epoch: 9 | loss: 0.2972810
+	speed: 0.4843s/iter; left time: 635.8784s
+	iters: 300, epoch: 9 | loss: 0.3357500
+	speed: 0.4844s/iter; left time: 587.5529s
+	iters: 400, epoch: 9 | loss: 0.3306200
+	speed: 0.4845s/iter; left time: 539.2086s
+	iters: 500, epoch: 9 | loss: 0.3262559
+	speed: 0.4844s/iter; left time: 490.6972s
+	iters: 600, epoch: 9 | loss: 0.3036365
+	speed: 0.4844s/iter; left time: 442.2418s
+	iters: 700, epoch: 9 | loss: 0.3114979
+	speed: 0.4843s/iter; left time: 393.7231s
+Epoch: 9 cost time: 366.02531576156616
+Epoch: 9, Steps: 756 | Train Loss: 0.2958161 Vali Loss: 0.3739435 Test Loss: 0.4290308
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 3.90625e-06
+	iters: 100, epoch: 10 | loss: 0.2953930
+	speed: 1.1216s/iter; left time: 736.9027s
+	iters: 200, epoch: 10 | loss: 0.2950241
+	speed: 0.4843s/iter; left time: 269.7489s
+	iters: 300, epoch: 10 | loss: 0.3017443
+	speed: 0.4844s/iter; left time: 221.3679s
+	iters: 400, epoch: 10 | loss: 0.3147839
+	speed: 0.4843s/iter; left time: 172.9039s
+	iters: 500, epoch: 10 | loss: 0.2810569
+	speed: 0.4842s/iter; left time: 124.4510s
+	iters: 600, epoch: 10 | loss: 0.3046104
+	speed: 0.4843s/iter; left time: 76.0417s
+	iters: 700, epoch: 10 | loss: 0.2933682
+	speed: 0.4844s/iter; left time: 27.6136s
+Epoch: 10 cost time: 365.95592284202576
+Epoch: 10, Steps: 756 | Train Loss: 0.2954782 Vali Loss: 0.3732806 Test Loss: 0.4277820
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 1.953125e-06
+>>>>>>>testing : long_term_forecast_traffic_96_96_TimeXer_custom_ftM_sl96_ll48_pl96_dm512_nh8_el3_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 3413
+test shape: (3413, 96, 862) (3413, 96, 862)
+test shape: (3413, 96, 862) (3413, 96, 862)
+mse:0.42927345633506775, mae:0.27143749594688416, dtw:Not calculated
+Using GPU
+Args in experiment:
+[1mBasic Config[0m
+  Task Name:          long_term_forecast  Is Training:        1                   
+  Model ID:           traffic_96_192      Model:              TimeXer             
+
+[1mData Loader[0m
+  Data:               custom              Root Path:          ./dataset/traffic/  
+  Data Path:          traffic.csv         Features:           M                   
+  Target:             OT                  Freq:               h                   
+  Checkpoints:        ./checkpoints/      
+
+[1mForecasting Task[0m
+  Seq Len:            96                  Label Len:          48                  
+  Pred Len:           192                 Seasonal Patterns:  Monthly             
+  Inverse:            0                   
+
+[1mModel Parameters[0m
+  Top k:              5                   Num Kernels:        6                   
+  Enc In:             862                 Dec In:             862                 
+  C Out:              862                 d model:            512                 
+  n heads:            8                   e layers:           3                   
+  d layers:           1                   d FF:               512                 
+  Moving Avg:         25                  Factor:             3                   
+  Distil:             1                   Dropout:            0.1                 
+  Embed:              timeF               Activation:         gelu                
+
+[1mRun Parameters[0m
+  Num Workers:        10                  Itr:                1                   
+  Train Epochs:       10                  Batch Size:         16                  
+  Patience:           3                   Learning Rate:      0.001               
+  Des:                Exp                 Loss:               MSE                 
+  Lradj:              type1               Use Amp:            0                   
+
+[1mGPU[0m
+  Use GPU:            1                   GPU:                0                   
+  Use Multi GPU:      0                   Devices:            0,1,2,3             
+
+[1mDe-stationary Projector Params[0m
+  P Hidden Dims:      128, 128            P Hidden Layers:    2                   
+
+Use GPU: cuda:0
+🚀 Lazy Loading: TimeXer ...
+Total params: 9,077,440
+Trainable params: 9,077,440
+en_embedding.glb_token: 441,344
+en_embedding.value_embedding.weight: 8,192
+ex_embedding.value_embedding.weight: 49,152
+ex_embedding.value_embedding.bias: 512
+encoder.layers.0.self_attention.query_projection.weight: 262,144
+encoder.layers.0.self_attention.query_projection.bias: 512
+encoder.layers.0.self_attention.key_projection.weight: 262,144
+encoder.layers.0.self_attention.key_projection.bias: 512
+encoder.layers.0.self_attention.value_projection.weight: 262,144
+encoder.layers.0.self_attention.value_projection.bias: 512
+encoder.layers.0.self_attention.out_projection.weight: 262,144
+encoder.layers.0.self_attention.out_projection.bias: 512
+encoder.layers.0.cross_attention.query_projection.weight: 262,144
+encoder.layers.0.cross_attention.query_projection.bias: 512
+encoder.layers.0.cross_attention.key_projection.weight: 262,144
+encoder.layers.0.cross_attention.key_projection.bias: 512
+encoder.layers.0.cross_attention.value_projection.weight: 262,144
+encoder.layers.0.cross_attention.value_projection.bias: 512
+encoder.layers.0.cross_attention.out_projection.weight: 262,144
+encoder.layers.0.cross_attention.out_projection.bias: 512
+encoder.layers.0.conv1.weight: 262,144
+encoder.layers.0.conv1.bias: 512
+encoder.layers.0.conv2.weight: 262,144
+encoder.layers.0.conv2.bias: 512
+encoder.layers.0.norm1.weight: 512
+encoder.layers.0.norm1.bias: 512
+encoder.layers.0.norm2.weight: 512
+encoder.layers.0.norm2.bias: 512
+encoder.layers.0.norm3.weight: 512
+encoder.layers.0.norm3.bias: 512
+encoder.layers.1.self_attention.query_projection.weight: 262,144
+encoder.layers.1.self_attention.query_projection.bias: 512
+encoder.layers.1.self_attention.key_projection.weight: 262,144
+encoder.layers.1.self_attention.key_projection.bias: 512
+encoder.layers.1.self_attention.value_projection.weight: 262,144
+encoder.layers.1.self_attention.value_projection.bias: 512
+encoder.layers.1.self_attention.out_projection.weight: 262,144
+encoder.layers.1.self_attention.out_projection.bias: 512
+encoder.layers.1.cross_attention.query_projection.weight: 262,144
+encoder.layers.1.cross_attention.query_projection.bias: 512
+encoder.layers.1.cross_attention.key_projection.weight: 262,144
+encoder.layers.1.cross_attention.key_projection.bias: 512
+encoder.layers.1.cross_attention.value_projection.weight: 262,144
+encoder.layers.1.cross_attention.value_projection.bias: 512
+encoder.layers.1.cross_attention.out_projection.weight: 262,144
+encoder.layers.1.cross_attention.out_projection.bias: 512
+encoder.layers.1.conv1.weight: 262,144
+encoder.layers.1.conv1.bias: 512
+encoder.layers.1.conv2.weight: 262,144
+encoder.layers.1.conv2.bias: 512
+encoder.layers.1.norm1.weight: 512
+encoder.layers.1.norm1.bias: 512
+encoder.layers.1.norm2.weight: 512
+encoder.layers.1.norm2.bias: 512
+encoder.layers.1.norm3.weight: 512
+encoder.layers.1.norm3.bias: 512
+encoder.layers.2.self_attention.query_projection.weight: 262,144
+encoder.layers.2.self_attention.query_projection.bias: 512
+encoder.layers.2.self_attention.key_projection.weight: 262,144
+encoder.layers.2.self_attention.key_projection.bias: 512
+encoder.layers.2.self_attention.value_projection.weight: 262,144
+encoder.layers.2.self_attention.value_projection.bias: 512
+encoder.layers.2.self_attention.out_projection.weight: 262,144
+encoder.layers.2.self_attention.out_projection.bias: 512
+encoder.layers.2.cross_attention.query_projection.weight: 262,144
+encoder.layers.2.cross_attention.query_projection.bias: 512
+encoder.layers.2.cross_attention.key_projection.weight: 262,144
+encoder.layers.2.cross_attention.key_projection.bias: 512
+encoder.layers.2.cross_attention.value_projection.weight: 262,144
+encoder.layers.2.cross_attention.value_projection.bias: 512
+encoder.layers.2.cross_attention.out_projection.weight: 262,144
+encoder.layers.2.cross_attention.out_projection.bias: 512
+encoder.layers.2.conv1.weight: 262,144
+encoder.layers.2.conv1.bias: 512
+encoder.layers.2.conv2.weight: 262,144
+encoder.layers.2.conv2.bias: 512
+encoder.layers.2.norm1.weight: 512
+encoder.layers.2.norm1.bias: 512
+encoder.layers.2.norm2.weight: 512
+encoder.layers.2.norm2.bias: 512
+encoder.layers.2.norm3.weight: 512
+encoder.layers.2.norm3.bias: 512
+encoder.norm.weight: 512
+encoder.norm.bias: 512
+head.linear.weight: 688,128
+head.linear.bias: 192
+>>>>>>>start training : long_term_forecast_traffic_96_192_TimeXer_custom_ftM_sl96_ll48_pl192_dm512_nh8_el3_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 11993
+val 1565
+test 3317
+	iters: 100, epoch: 1 | loss: 0.4307856
+	speed: 0.4843s/iter; left time: 3584.3662s
+	iters: 200, epoch: 1 | loss: 0.4289146
+	speed: 0.4846s/iter; left time: 3538.0365s
+	iters: 300, epoch: 1 | loss: 0.3939539
+	speed: 0.4863s/iter; left time: 3501.6177s
+	iters: 400, epoch: 1 | loss: 0.3481868
+	speed: 0.4865s/iter; left time: 3454.3310s
+	iters: 500, epoch: 1 | loss: 0.3408524
+	speed: 0.4867s/iter; left time: 3407.5878s
+	iters: 600, epoch: 1 | loss: 0.3752660
+	speed: 0.4874s/iter; left time: 3363.8779s
+	iters: 700, epoch: 1 | loss: 0.3555032
+	speed: 0.4874s/iter; left time: 3314.6993s
+Epoch: 1 cost time: 364.7007064819336
+Epoch: 1, Steps: 750 | Train Loss: 0.4076756 Vali Loss: 0.4119546 Test Loss: 0.4948737
+Validation loss decreased (inf --> 0.411955).  Saving model ...
+Updating learning rate to 0.001
+	iters: 100, epoch: 2 | loss: 0.3287355
+	speed: 1.1018s/iter; left time: 7327.8417s
+	iters: 200, epoch: 2 | loss: 0.3018936
+	speed: 0.4879s/iter; left time: 3196.4795s
+	iters: 300, epoch: 2 | loss: 0.3192210
+	speed: 0.4879s/iter; left time: 3147.1869s
+	iters: 400, epoch: 2 | loss: 0.3539620
+	speed: 0.4876s/iter; left time: 3096.8616s
+	iters: 500, epoch: 2 | loss: 0.3217308
+	speed: 0.4878s/iter; left time: 3049.4182s
+	iters: 600, epoch: 2 | loss: 0.3361080
+	speed: 0.4878s/iter; left time: 3000.4299s
+	iters: 700, epoch: 2 | loss: 0.3377759
+	speed: 0.4876s/iter; left time: 2950.6791s
+Epoch: 2 cost time: 365.6812436580658
+Epoch: 2, Steps: 750 | Train Loss: 0.3434210 Vali Loss: 0.3972887 Test Loss: 0.4744316
+Validation loss decreased (0.411955 --> 0.397289).  Saving model ...
+Updating learning rate to 0.0005
+	iters: 100, epoch: 3 | loss: 0.3166308
+	speed: 1.1013s/iter; left time: 6498.9454s
+	iters: 200, epoch: 3 | loss: 0.3256088
+	speed: 0.4873s/iter; left time: 2827.0731s
+	iters: 300, epoch: 3 | loss: 0.3269108
+	speed: 0.4873s/iter; left time: 2778.2897s
+	iters: 400, epoch: 3 | loss: 0.3128347
+	speed: 0.4874s/iter; left time: 2729.6550s
+	iters: 500, epoch: 3 | loss: 0.3155097
+	speed: 0.4874s/iter; left time: 2680.9821s
+	iters: 600, epoch: 3 | loss: 0.3155344
+	speed: 0.4872s/iter; left time: 2631.5349s
+	iters: 700, epoch: 3 | loss: 0.3211209
+	speed: 0.4873s/iter; left time: 2582.9930s
+Epoch: 3 cost time: 365.3396644592285
+Epoch: 3, Steps: 750 | Train Loss: 0.3249266 Vali Loss: 0.3871922 Test Loss: 0.4680151
+Validation loss decreased (0.397289 --> 0.387192).  Saving model ...
+Updating learning rate to 0.00025
+	iters: 100, epoch: 4 | loss: 0.3342724
+	speed: 1.1013s/iter; left time: 5672.9115s
+	iters: 200, epoch: 4 | loss: 0.3255121
+	speed: 0.4872s/iter; left time: 2460.8171s
+	iters: 300, epoch: 4 | loss: 0.3297978
+	speed: 0.4872s/iter; left time: 2412.0659s
+	iters: 400, epoch: 4 | loss: 0.2944808
+	speed: 0.4872s/iter; left time: 2363.3009s
+	iters: 500, epoch: 4 | loss: 0.3365398
+	speed: 0.4871s/iter; left time: 2314.0634s
+	iters: 600, epoch: 4 | loss: 0.3174875
+	speed: 0.4873s/iter; left time: 2266.2977s
+	iters: 700, epoch: 4 | loss: 0.3333334
+	speed: 0.4870s/iter; left time: 2216.1669s
+Epoch: 4 cost time: 365.2344000339508
+Epoch: 4, Steps: 750 | Train Loss: 0.3161150 Vali Loss: 0.3766070 Test Loss: 0.4505204
+Validation loss decreased (0.387192 --> 0.376607).  Saving model ...
+Updating learning rate to 0.000125
+	iters: 100, epoch: 5 | loss: 0.3178708
+	speed: 1.1007s/iter; left time: 4844.3177s
+	iters: 200, epoch: 5 | loss: 0.3148701
+	speed: 0.4871s/iter; left time: 2094.9678s
+	iters: 300, epoch: 5 | loss: 0.3055134
+	speed: 0.4870s/iter; left time: 2045.9394s
+	iters: 400, epoch: 5 | loss: 0.2929966
+	speed: 0.4869s/iter; left time: 1996.9156s
+	iters: 500, epoch: 5 | loss: 0.2985164
+	speed: 0.4871s/iter; left time: 1949.0271s
+	iters: 600, epoch: 5 | loss: 0.2986597
+	speed: 0.4871s/iter; left time: 1900.0015s
+	iters: 700, epoch: 5 | loss: 0.3159984
+	speed: 0.4868s/iter; left time: 1850.4472s
+Epoch: 5 cost time: 365.1227617263794
+Epoch: 5, Steps: 750 | Train Loss: 0.3109601 Vali Loss: 0.3741043 Test Loss: 0.4474829
+Validation loss decreased (0.376607 --> 0.374104).  Saving model ...
+Updating learning rate to 6.25e-05
+	iters: 100, epoch: 6 | loss: 0.3221774
+	speed: 1.1006s/iter; left time: 4018.1868s
+	iters: 200, epoch: 6 | loss: 0.3315641
+	speed: 0.4869s/iter; left time: 1729.1331s
+	iters: 300, epoch: 6 | loss: 0.3060511
+	speed: 0.4872s/iter; left time: 1681.2908s
+	iters: 400, epoch: 6 | loss: 0.3017240
+	speed: 0.4869s/iter; left time: 1631.7271s
+	iters: 500, epoch: 6 | loss: 0.3001303
+	speed: 0.4870s/iter; left time: 1583.3940s
+	iters: 600, epoch: 6 | loss: 0.2986363
+	speed: 0.4871s/iter; left time: 1534.8698s
+	iters: 700, epoch: 6 | loss: 0.3038336
+	speed: 0.4871s/iter; left time: 1485.9905s
+Epoch: 6 cost time: 365.1136465072632
+Epoch: 6, Steps: 750 | Train Loss: 0.3080391 Vali Loss: 0.3759610 Test Loss: 0.4505843
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 3.125e-05
+	iters: 100, epoch: 7 | loss: 0.3025146
+	speed: 1.1000s/iter; left time: 3191.2417s
+	iters: 200, epoch: 7 | loss: 0.2928407
+	speed: 0.4871s/iter; left time: 1364.2381s
+	iters: 300, epoch: 7 | loss: 0.3246906
+	speed: 0.4871s/iter; left time: 1315.6001s
+	iters: 400, epoch: 7 | loss: 0.2988331
+	speed: 0.4871s/iter; left time: 1267.0223s
+	iters: 500, epoch: 7 | loss: 0.3153027
+	speed: 0.4867s/iter; left time: 1217.2647s
+	iters: 600, epoch: 7 | loss: 0.3088484
+	speed: 0.4870s/iter; left time: 1169.3878s
+	iters: 700, epoch: 7 | loss: 0.2949606
+	speed: 0.4875s/iter; left time: 1121.7879s
+Epoch: 7 cost time: 365.14058780670166
+Epoch: 7, Steps: 750 | Train Loss: 0.3061939 Vali Loss: 0.3762611 Test Loss: 0.4523811
+EarlyStopping counter: 2 out of 3
+Updating learning rate to 1.5625e-05
+	iters: 100, epoch: 8 | loss: 0.2897615
+	speed: 1.1002s/iter; left time: 2366.4758s
+	iters: 200, epoch: 8 | loss: 0.3224283
+	speed: 0.4875s/iter; left time: 999.8241s
+	iters: 300, epoch: 8 | loss: 0.2864673
+	speed: 0.4874s/iter; left time: 951.0059s
+	iters: 400, epoch: 8 | loss: 0.3075768
+	speed: 0.4879s/iter; left time: 903.0920s
+	iters: 500, epoch: 8 | loss: 0.2898984
+	speed: 0.4876s/iter; left time: 853.8719s
+	iters: 600, epoch: 8 | loss: 0.2921908
+	speed: 0.4873s/iter; left time: 804.6130s
+	iters: 700, epoch: 8 | loss: 0.3193455
+	speed: 0.4875s/iter; left time: 756.0516s
+Epoch: 8 cost time: 365.4522933959961
+Epoch: 8, Steps: 750 | Train Loss: 0.3051562 Vali Loss: 0.3756228 Test Loss: 0.4508755
+EarlyStopping counter: 3 out of 3
+Early stopping
+>>>>>>>testing : long_term_forecast_traffic_96_192_TimeXer_custom_ftM_sl96_ll48_pl192_dm512_nh8_el3_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 3317
+test shape: (3317, 192, 862) (3317, 192, 862)
+test shape: (3317, 192, 862) (3317, 192, 862)
+mse:0.4474463164806366, mae:0.2806536555290222, dtw:Not calculated
+Using GPU
+Args in experiment:
+[1mBasic Config[0m
+  Task Name:          long_term_forecast  Is Training:        1                   
+  Model ID:           traffic_96_336      Model:              TimeXer             
+
+[1mData Loader[0m
+  Data:               custom              Root Path:          ./dataset/traffic/  
+  Data Path:          traffic.csv         Features:           M                   
+  Target:             OT                  Freq:               h                   
+  Checkpoints:        ./checkpoints/      
+
+[1mForecasting Task[0m
+  Seq Len:            96                  Label Len:          48                  
+  Pred Len:           336                 Seasonal Patterns:  Monthly             
+  Inverse:            0                   
+
+[1mModel Parameters[0m
+  Top k:              5                   Num Kernels:        6                   
+  Enc In:             862                 Dec In:             862                 
+  C Out:              862                 d model:            512                 
+  n heads:            8                   e layers:           2                   
+  d layers:           1                   d FF:               512                 
+  Moving Avg:         25                  Factor:             3                   
+  Distil:             1                   Dropout:            0.1                 
+  Embed:              timeF               Activation:         gelu                
+
+[1mRun Parameters[0m
+  Num Workers:        10                  Itr:                1                   
+  Train Epochs:       10                  Batch Size:         16                  
+  Patience:           3                   Learning Rate:      0.001               
+  Des:                Exp                 Loss:               MSE                 
+  Lradj:              type1               Use Amp:            0                   
+
+[1mGPU[0m
+  Use GPU:            1                   GPU:                0                   
+  Use Multi GPU:      0                   Devices:            0,1,2,3             
+
+[1mDe-stationary Projector Params[0m
+  P Hidden Dims:      128, 128            P Hidden Layers:    2                   
+
+Use GPU: cuda:0
+🚀 Lazy Loading: TimeXer ...
+Total params: 6,964,048
+Trainable params: 6,964,048
+en_embedding.glb_token: 441,344
+en_embedding.value_embedding.weight: 8,192
+ex_embedding.value_embedding.weight: 49,152
+ex_embedding.value_embedding.bias: 512
+encoder.layers.0.self_attention.query_projection.weight: 262,144
+encoder.layers.0.self_attention.query_projection.bias: 512
+encoder.layers.0.self_attention.key_projection.weight: 262,144
+encoder.layers.0.self_attention.key_projection.bias: 512
+encoder.layers.0.self_attention.value_projection.weight: 262,144
+encoder.layers.0.self_attention.value_projection.bias: 512
+encoder.layers.0.self_attention.out_projection.weight: 262,144
+encoder.layers.0.self_attention.out_projection.bias: 512
+encoder.layers.0.cross_attention.query_projection.weight: 262,144
+encoder.layers.0.cross_attention.query_projection.bias: 512
+encoder.layers.0.cross_attention.key_projection.weight: 262,144
+encoder.layers.0.cross_attention.key_projection.bias: 512
+encoder.layers.0.cross_attention.value_projection.weight: 262,144
+encoder.layers.0.cross_attention.value_projection.bias: 512
+encoder.layers.0.cross_attention.out_projection.weight: 262,144
+encoder.layers.0.cross_attention.out_projection.bias: 512
+encoder.layers.0.conv1.weight: 262,144
+encoder.layers.0.conv1.bias: 512
+encoder.layers.0.conv2.weight: 262,144
+encoder.layers.0.conv2.bias: 512
+encoder.layers.0.norm1.weight: 512
+encoder.layers.0.norm1.bias: 512
+encoder.layers.0.norm2.weight: 512
+encoder.layers.0.norm2.bias: 512
+encoder.layers.0.norm3.weight: 512
+encoder.layers.0.norm3.bias: 512
+encoder.layers.1.self_attention.query_projection.weight: 262,144
+encoder.layers.1.self_attention.query_projection.bias: 512
+encoder.layers.1.self_attention.key_projection.weight: 262,144
+encoder.layers.1.self_attention.key_projection.bias: 512
+encoder.layers.1.self_attention.value_projection.weight: 262,144
+encoder.layers.1.self_attention.value_projection.bias: 512
+encoder.layers.1.self_attention.out_projection.weight: 262,144
+encoder.layers.1.self_attention.out_projection.bias: 512
+encoder.layers.1.cross_attention.query_projection.weight: 262,144
+encoder.layers.1.cross_attention.query_projection.bias: 512
+encoder.layers.1.cross_attention.key_projection.weight: 262,144
+encoder.layers.1.cross_attention.key_projection.bias: 512
+encoder.layers.1.cross_attention.value_projection.weight: 262,144
+encoder.layers.1.cross_attention.value_projection.bias: 512
+encoder.layers.1.cross_attention.out_projection.weight: 262,144
+encoder.layers.1.cross_attention.out_projection.bias: 512
+encoder.layers.1.conv1.weight: 262,144
+encoder.layers.1.conv1.bias: 512
+encoder.layers.1.conv2.weight: 262,144
+encoder.layers.1.conv2.bias: 512
+encoder.layers.1.norm1.weight: 512
+encoder.layers.1.norm1.bias: 512
+encoder.layers.1.norm2.weight: 512
+encoder.layers.1.norm2.bias: 512
+encoder.layers.1.norm3.weight: 512
+encoder.layers.1.norm3.bias: 512
+encoder.norm.weight: 512
+encoder.norm.bias: 512
+head.linear.weight: 1,204,224
+head.linear.bias: 336
+>>>>>>>start training : long_term_forecast_traffic_96_336_TimeXer_custom_ftM_sl96_ll48_pl336_dm512_nh8_el2_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 11849
+val 1421
+test 3173
+	iters: 100, epoch: 1 | loss: 0.4417333
+	speed: 0.3359s/iter; left time: 2455.7044s
+	iters: 200, epoch: 1 | loss: 0.4431141
+	speed: 0.3335s/iter; left time: 2404.6884s
+	iters: 300, epoch: 1 | loss: 0.3728484
+	speed: 0.3343s/iter; left time: 2377.0730s
+	iters: 400, epoch: 1 | loss: 0.4032278
+	speed: 0.3349s/iter; left time: 2348.1382s
+	iters: 500, epoch: 1 | loss: 0.3993939
+	speed: 0.3353s/iter; left time: 2317.1880s
+	iters: 600, epoch: 1 | loss: 0.3916613
+	speed: 0.3354s/iter; left time: 2284.7274s
+	iters: 700, epoch: 1 | loss: 0.3619484
+	speed: 0.3357s/iter; left time: 2252.8087s
+Epoch: 1 cost time: 248.2779996395111
+Epoch: 1, Steps: 741 | Train Loss: 0.4150694 Vali Loss: 0.4240568 Test Loss: 0.5116567
+Validation loss decreased (inf --> 0.424057).  Saving model ...
+Updating learning rate to 0.001
+	iters: 100, epoch: 2 | loss: 0.3512987
+	speed: 0.7516s/iter; left time: 4937.6895s
+	iters: 200, epoch: 2 | loss: 0.3399730
+	speed: 0.3360s/iter; left time: 2174.0834s
+	iters: 300, epoch: 2 | loss: 0.3502235
+	speed: 0.3360s/iter; left time: 2140.0920s
+	iters: 400, epoch: 2 | loss: 0.3376206
+	speed: 0.3364s/iter; left time: 2108.9175s
+	iters: 500, epoch: 2 | loss: 0.3500835
+	speed: 0.3361s/iter; left time: 2073.8587s
+	iters: 600, epoch: 2 | loss: 0.3385850
+	speed: 0.3362s/iter; left time: 2040.4987s
+	iters: 700, epoch: 2 | loss: 0.3408094
+	speed: 0.3363s/iter; left time: 2007.9116s
+Epoch: 2 cost time: 249.0432951450348
+Epoch: 2, Steps: 741 | Train Loss: 0.3543342 Vali Loss: 0.4053328 Test Loss: 0.4931206
+Validation loss decreased (0.424057 --> 0.405333).  Saving model ...
+Updating learning rate to 0.0005
+	iters: 100, epoch: 3 | loss: 0.3333493
+	speed: 0.7535s/iter; left time: 4392.4332s
+	iters: 200, epoch: 3 | loss: 0.3196975
+	speed: 0.3365s/iter; left time: 1927.8538s
+	iters: 300, epoch: 3 | loss: 0.3288865
+	speed: 0.3366s/iter; left time: 1894.8027s
+	iters: 400, epoch: 3 | loss: 0.3280239
+	speed: 0.3364s/iter; left time: 1859.7546s
+	iters: 500, epoch: 3 | loss: 0.3454868
+	speed: 0.3365s/iter; left time: 1826.7025s
+	iters: 600, epoch: 3 | loss: 0.3270791
+	speed: 0.3365s/iter; left time: 1793.1568s
+	iters: 700, epoch: 3 | loss: 0.3153958
+	speed: 0.3364s/iter; left time: 1758.9152s
+Epoch: 3 cost time: 249.2901918888092
+Epoch: 3, Steps: 741 | Train Loss: 0.3374145 Vali Loss: 0.3965958 Test Loss: 0.4801730
+Validation loss decreased (0.405333 --> 0.396596).  Saving model ...
+Updating learning rate to 0.00025
+	iters: 100, epoch: 4 | loss: 0.3224597
+	speed: 0.7532s/iter; left time: 3832.0888s
+	iters: 200, epoch: 4 | loss: 0.3252791
+	speed: 0.3361s/iter; left time: 1676.7008s
+	iters: 300, epoch: 4 | loss: 0.3451373
+	speed: 0.3364s/iter; left time: 1644.3818s
+	iters: 400, epoch: 4 | loss: 0.3377552
+	speed: 0.3362s/iter; left time: 1609.6809s
+	iters: 500, epoch: 4 | loss: 0.3488227
+	speed: 0.3364s/iter; left time: 1576.9493s
+	iters: 600, epoch: 4 | loss: 0.3342612
+	speed: 0.3364s/iter; left time: 1543.3578s
+	iters: 700, epoch: 4 | loss: 0.3444382
+	speed: 0.3364s/iter; left time: 1509.8038s
+Epoch: 4 cost time: 249.17882347106934
+Epoch: 4, Steps: 741 | Train Loss: 0.3295588 Vali Loss: 0.3953427 Test Loss: 0.4803799
+Validation loss decreased (0.396596 --> 0.395343).  Saving model ...
+Updating learning rate to 0.000125
+	iters: 100, epoch: 5 | loss: 0.3125819
+	speed: 0.7535s/iter; left time: 3275.4147s
+	iters: 200, epoch: 5 | loss: 0.3254744
+	speed: 0.3362s/iter; left time: 1427.6689s
+	iters: 300, epoch: 5 | loss: 0.3479798
+	speed: 0.3363s/iter; left time: 1394.4307s
+	iters: 400, epoch: 5 | loss: 0.3239157
+	speed: 0.3365s/iter; left time: 1361.8617s
+	iters: 500, epoch: 5 | loss: 0.3102003
+	speed: 0.3364s/iter; left time: 1327.7117s
+	iters: 600, epoch: 5 | loss: 0.3121831
+	speed: 0.3363s/iter; left time: 1293.6325s
+	iters: 700, epoch: 5 | loss: 0.3196524
+	speed: 0.3364s/iter; left time: 1260.3199s
+Epoch: 5 cost time: 249.18495845794678
+Epoch: 5, Steps: 741 | Train Loss: 0.3249485 Vali Loss: 0.3924609 Test Loss: 0.4778666
+Validation loss decreased (0.395343 --> 0.392461).  Saving model ...
+Updating learning rate to 6.25e-05
+	iters: 100, epoch: 6 | loss: 0.3245384
+	speed: 0.7544s/iter; left time: 2720.2347s
+	iters: 200, epoch: 6 | loss: 0.3204156
+	speed: 0.3362s/iter; left time: 1178.5504s
+	iters: 300, epoch: 6 | loss: 0.3220742
+	speed: 0.3364s/iter; left time: 1145.8330s
+	iters: 400, epoch: 6 | loss: 0.3209890
+	speed: 0.3361s/iter; left time: 1111.2673s
+	iters: 500, epoch: 6 | loss: 0.3048790
+	speed: 0.3361s/iter; left time: 1077.3916s
+	iters: 600, epoch: 6 | loss: 0.3300216
+	speed: 0.3360s/iter; left time: 1043.5041s
+	iters: 700, epoch: 6 | loss: 0.3226043
+	speed: 0.3362s/iter; left time: 1010.6243s
+Epoch: 6 cost time: 249.25819206237793
+Epoch: 6, Steps: 741 | Train Loss: 0.3222870 Vali Loss: 0.3905331 Test Loss: 0.4751115
+Validation loss decreased (0.392461 --> 0.390533).  Saving model ...
+Updating learning rate to 3.125e-05
+	iters: 100, epoch: 7 | loss: 0.3364265
+	speed: 0.7537s/iter; left time: 2159.2860s
+	iters: 200, epoch: 7 | loss: 0.2920046
+	speed: 0.3360s/iter; left time: 929.1332s
+	iters: 300, epoch: 7 | loss: 0.3038791
+	speed: 0.3361s/iter; left time: 895.8079s
+	iters: 400, epoch: 7 | loss: 0.3262778
+	speed: 0.3360s/iter; left time: 861.9274s
+	iters: 500, epoch: 7 | loss: 0.3011244
+	speed: 0.3362s/iter; left time: 828.7251s
+	iters: 600, epoch: 7 | loss: 0.3019506
+	speed: 0.3361s/iter; left time: 794.9382s
+	iters: 700, epoch: 7 | loss: 0.3095467
+	speed: 0.3363s/iter; left time: 761.7349s
+Epoch: 7 cost time: 249.04351615905762
+Epoch: 7, Steps: 741 | Train Loss: 0.3208586 Vali Loss: 0.3894825 Test Loss: 0.4724066
+Validation loss decreased (0.390533 --> 0.389483).  Saving model ...
+Updating learning rate to 1.5625e-05
+	iters: 100, epoch: 8 | loss: 0.3206800
+	speed: 0.7531s/iter; left time: 1599.5775s
+	iters: 200, epoch: 8 | loss: 0.3112495
+	speed: 0.3361s/iter; left time: 680.2170s
+	iters: 300, epoch: 8 | loss: 0.3087704
+	speed: 0.3362s/iter; left time: 646.9255s
+	iters: 400, epoch: 8 | loss: 0.3340865
+	speed: 0.3361s/iter; left time: 613.1179s
+	iters: 500, epoch: 8 | loss: 0.3176647
+	speed: 0.3362s/iter; left time: 579.5623s
+	iters: 600, epoch: 8 | loss: 0.3144030
+	speed: 0.3364s/iter; left time: 546.2784s
+	iters: 700, epoch: 8 | loss: 0.3102489
+	speed: 0.3364s/iter; left time: 512.6361s
+Epoch: 8 cost time: 249.09341263771057
+Epoch: 8, Steps: 741 | Train Loss: 0.3200286 Vali Loss: 0.3893734 Test Loss: 0.4745186
+Validation loss decreased (0.389483 --> 0.389373).  Saving model ...
+Updating learning rate to 7.8125e-06
+	iters: 100, epoch: 9 | loss: 0.2956145
+	speed: 0.7543s/iter; left time: 1043.1685s
+	iters: 200, epoch: 9 | loss: 0.3172087
+	speed: 0.3362s/iter; left time: 431.2850s
+	iters: 300, epoch: 9 | loss: 0.3235685
+	speed: 0.3361s/iter; left time: 397.6194s
+	iters: 400, epoch: 9 | loss: 0.3233286
+	speed: 0.3363s/iter; left time: 364.1645s
+	iters: 500, epoch: 9 | loss: 0.3096714
+	speed: 0.3363s/iter; left time: 330.6115s
+	iters: 600, epoch: 9 | loss: 0.3316522
+	speed: 0.3364s/iter; left time: 297.0771s
+	iters: 700, epoch: 9 | loss: 0.3285055
+	speed: 0.3363s/iter; left time: 263.3381s
+Epoch: 9 cost time: 249.15565490722656
+Epoch: 9, Steps: 741 | Train Loss: 0.3195373 Vali Loss: 0.3883739 Test Loss: 0.4716356
+Validation loss decreased (0.389373 --> 0.388374).  Saving model ...
+Updating learning rate to 3.90625e-06
+	iters: 100, epoch: 10 | loss: 0.3269196
+	speed: 0.7535s/iter; left time: 483.7217s
+	iters: 200, epoch: 10 | loss: 0.3016875
+	speed: 0.3360s/iter; left time: 182.1170s
+	iters: 300, epoch: 10 | loss: 0.3138569
+	speed: 0.3362s/iter; left time: 148.6040s
+	iters: 400, epoch: 10 | loss: 0.3137125
+	speed: 0.3361s/iter; left time: 114.9378s
+	iters: 500, epoch: 10 | loss: 0.3258389
+	speed: 0.3362s/iter; left time: 81.3620s
+	iters: 600, epoch: 10 | loss: 0.3207307
+	speed: 0.3364s/iter; left time: 47.7720s
+	iters: 700, epoch: 10 | loss: 0.3220532
+	speed: 0.3366s/iter; left time: 14.1378s
+Epoch: 10 cost time: 249.1313443183899
+Epoch: 10, Steps: 741 | Train Loss: 0.3193392 Vali Loss: 0.3885722 Test Loss: 0.4727123
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 1.953125e-06
+>>>>>>>testing : long_term_forecast_traffic_96_336_TimeXer_custom_ftM_sl96_ll48_pl336_dm512_nh8_el2_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 3173
+test shape: (3173, 336, 862) (3173, 336, 862)
+test shape: (3173, 336, 862) (3173, 336, 862)
+mse:0.4710068702697754, mae:0.28877848386764526, dtw:Not calculated
+Using GPU
+Args in experiment:
+[1mBasic Config[0m
+  Task Name:          long_term_forecast  Is Training:        1                   
+  Model ID:           traffic_96_720      Model:              TimeXer             
+
+[1mData Loader[0m
+  Data:               custom              Root Path:          ./dataset/traffic/  
+  Data Path:          traffic.csv         Features:           M                   
+  Target:             OT                  Freq:               h                   
+  Checkpoints:        ./checkpoints/      
+
+[1mForecasting Task[0m
+  Seq Len:            96                  Label Len:          48                  
+  Pred Len:           720                 Seasonal Patterns:  Monthly             
+  Inverse:            0                   
+
+[1mModel Parameters[0m
+  Top k:              5                   Num Kernels:        6                   
+  Enc In:             862                 Dec In:             862                 
+  C Out:              862                 d model:            512                 
+  n heads:            8                   e layers:           2                   
+  d layers:           1                   d FF:               512                 
+  Moving Avg:         25                  Factor:             3                   
+  Distil:             1                   Dropout:            0.1                 
+  Embed:              timeF               Activation:         gelu                
+
+[1mRun Parameters[0m
+  Num Workers:        10                  Itr:                1                   
+  Train Epochs:       10                  Batch Size:         16                  
+  Patience:           3                   Learning Rate:      0.001               
+  Des:                Exp                 Loss:               MSE                 
+  Lradj:              type1               Use Amp:            0                   
+
+[1mGPU[0m
+  Use GPU:            1                   GPU:                0                   
+  Use Multi GPU:      0                   Devices:            0,1,2,3             
+
+[1mDe-stationary Projector Params[0m
+  P Hidden Dims:      128, 128            P Hidden Layers:    2                   
+
+Use GPU: cuda:0
+🚀 Lazy Loading: TimeXer ...
+Total params: 8,340,688
+Trainable params: 8,340,688
+en_embedding.glb_token: 441,344
+en_embedding.value_embedding.weight: 8,192
+ex_embedding.value_embedding.weight: 49,152
+ex_embedding.value_embedding.bias: 512
+encoder.layers.0.self_attention.query_projection.weight: 262,144
+encoder.layers.0.self_attention.query_projection.bias: 512
+encoder.layers.0.self_attention.key_projection.weight: 262,144
+encoder.layers.0.self_attention.key_projection.bias: 512
+encoder.layers.0.self_attention.value_projection.weight: 262,144
+encoder.layers.0.self_attention.value_projection.bias: 512
+encoder.layers.0.self_attention.out_projection.weight: 262,144
+encoder.layers.0.self_attention.out_projection.bias: 512
+encoder.layers.0.cross_attention.query_projection.weight: 262,144
+encoder.layers.0.cross_attention.query_projection.bias: 512
+encoder.layers.0.cross_attention.key_projection.weight: 262,144
+encoder.layers.0.cross_attention.key_projection.bias: 512
+encoder.layers.0.cross_attention.value_projection.weight: 262,144
+encoder.layers.0.cross_attention.value_projection.bias: 512
+encoder.layers.0.cross_attention.out_projection.weight: 262,144
+encoder.layers.0.cross_attention.out_projection.bias: 512
+encoder.layers.0.conv1.weight: 262,144
+encoder.layers.0.conv1.bias: 512
+encoder.layers.0.conv2.weight: 262,144
+encoder.layers.0.conv2.bias: 512
+encoder.layers.0.norm1.weight: 512
+encoder.layers.0.norm1.bias: 512
+encoder.layers.0.norm2.weight: 512
+encoder.layers.0.norm2.bias: 512
+encoder.layers.0.norm3.weight: 512
+encoder.layers.0.norm3.bias: 512
+encoder.layers.1.self_attention.query_projection.weight: 262,144
+encoder.layers.1.self_attention.query_projection.bias: 512
+encoder.layers.1.self_attention.key_projection.weight: 262,144
+encoder.layers.1.self_attention.key_projection.bias: 512
+encoder.layers.1.self_attention.value_projection.weight: 262,144
+encoder.layers.1.self_attention.value_projection.bias: 512
+encoder.layers.1.self_attention.out_projection.weight: 262,144
+encoder.layers.1.self_attention.out_projection.bias: 512
+encoder.layers.1.cross_attention.query_projection.weight: 262,144
+encoder.layers.1.cross_attention.query_projection.bias: 512
+encoder.layers.1.cross_attention.key_projection.weight: 262,144
+encoder.layers.1.cross_attention.key_projection.bias: 512
+encoder.layers.1.cross_attention.value_projection.weight: 262,144
+encoder.layers.1.cross_attention.value_projection.bias: 512
+encoder.layers.1.cross_attention.out_projection.weight: 262,144
+encoder.layers.1.cross_attention.out_projection.bias: 512
+encoder.layers.1.conv1.weight: 262,144
+encoder.layers.1.conv1.bias: 512
+encoder.layers.1.conv2.weight: 262,144
+encoder.layers.1.conv2.bias: 512
+encoder.layers.1.norm1.weight: 512
+encoder.layers.1.norm1.bias: 512
+encoder.layers.1.norm2.weight: 512
+encoder.layers.1.norm2.bias: 512
+encoder.layers.1.norm3.weight: 512
+encoder.layers.1.norm3.bias: 512
+encoder.norm.weight: 512
+encoder.norm.bias: 512
+head.linear.weight: 2,580,480
+head.linear.bias: 720
+>>>>>>>start training : long_term_forecast_traffic_96_720_TimeXer_custom_ftM_sl96_ll48_pl720_dm512_nh8_el2_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 11465
+val 1037
+test 2789
+	iters: 100, epoch: 1 | loss: 0.4573563
+	speed: 0.3493s/iter; left time: 2470.1267s
+	iters: 200, epoch: 1 | loss: 0.4426564
+	speed: 0.3471s/iter; left time: 2419.7720s
+	iters: 300, epoch: 1 | loss: 0.4085888
+	speed: 0.3470s/iter; left time: 2384.3274s
+	iters: 400, epoch: 1 | loss: 0.3727762
+	speed: 0.3473s/iter; left time: 2351.5861s
+	iters: 500, epoch: 1 | loss: 0.3833023
+	speed: 0.3479s/iter; left time: 2320.7242s
+	iters: 600, epoch: 1 | loss: 0.3597209
+	speed: 0.3485s/iter; left time: 2290.1700s
+	iters: 700, epoch: 1 | loss: 0.3718607
+	speed: 0.3487s/iter; left time: 2256.3908s
+Epoch: 1 cost time: 249.53842425346375
+Epoch: 1, Steps: 717 | Train Loss: 0.4346906 Vali Loss: 0.4665812 Test Loss: 0.5390480
+Validation loss decreased (inf --> 0.466581).  Saving model ...
+Updating learning rate to 0.001
+	iters: 100, epoch: 2 | loss: 0.4098139
+	speed: 0.7046s/iter; left time: 4476.7787s
+	iters: 200, epoch: 2 | loss: 0.3966647
+	speed: 0.3478s/iter; left time: 2175.2133s
+	iters: 300, epoch: 2 | loss: 0.3568468
+	speed: 0.3478s/iter; left time: 2140.4866s
+	iters: 400, epoch: 2 | loss: 0.3898653
+	speed: 0.3479s/iter; left time: 2106.4064s
+	iters: 500, epoch: 2 | loss: 0.3669161
+	speed: 0.3479s/iter; left time: 2071.6741s
+	iters: 600, epoch: 2 | loss: 0.3746251
+	speed: 0.3480s/iter; left time: 2037.2026s
+	iters: 700, epoch: 2 | loss: 0.3661624
+	speed: 0.3480s/iter; left time: 2002.6437s
+Epoch: 2 cost time: 249.44829607009888
+Epoch: 2, Steps: 717 | Train Loss: 0.3715520 Vali Loss: 0.4542595 Test Loss: 0.5344598
+Validation loss decreased (0.466581 --> 0.454260).  Saving model ...
+Updating learning rate to 0.0005
+	iters: 100, epoch: 3 | loss: 0.3417826
+	speed: 0.7062s/iter; left time: 3980.5809s
+	iters: 200, epoch: 3 | loss: 0.3299572
+	speed: 0.3479s/iter; left time: 1926.5093s
+	iters: 300, epoch: 3 | loss: 0.3593729
+	speed: 0.3480s/iter; left time: 1892.2217s
+	iters: 400, epoch: 3 | loss: 0.3597405
+	speed: 0.3481s/iter; left time: 1857.8631s
+	iters: 500, epoch: 3 | loss: 0.3286672
+	speed: 0.3480s/iter; left time: 1822.2962s
+	iters: 600, epoch: 3 | loss: 0.3563266
+	speed: 0.3481s/iter; left time: 1788.2721s
+	iters: 700, epoch: 3 | loss: 0.3700069
+	speed: 0.3479s/iter; left time: 1752.5385s
+Epoch: 3 cost time: 249.50265669822693
+Epoch: 3, Steps: 717 | Train Loss: 0.3535851 Vali Loss: 0.4462131 Test Loss: 0.5263464
+Validation loss decreased (0.454260 --> 0.446213).  Saving model ...
+Updating learning rate to 0.00025
+	iters: 100, epoch: 4 | loss: 0.3471092
+	speed: 0.7062s/iter; left time: 3474.2721s
+	iters: 200, epoch: 4 | loss: 0.3439940
+	speed: 0.3478s/iter; left time: 1676.4527s
+	iters: 300, epoch: 4 | loss: 0.3282398
+	speed: 0.3480s/iter; left time: 1642.3946s
+	iters: 400, epoch: 4 | loss: 0.3790326
+	speed: 0.3481s/iter; left time: 1608.0787s
+	iters: 500, epoch: 4 | loss: 0.3623412
+	speed: 0.3481s/iter; left time: 1573.2256s
+	iters: 600, epoch: 4 | loss: 0.3647435
+	speed: 0.3479s/iter; left time: 1537.7491s
+	iters: 700, epoch: 4 | loss: 0.3256190
+	speed: 0.3479s/iter; left time: 1503.0183s
+Epoch: 4 cost time: 249.47064352035522
+Epoch: 4, Steps: 717 | Train Loss: 0.3457792 Vali Loss: 0.4398142 Test Loss: 0.5206497
+Validation loss decreased (0.446213 --> 0.439814).  Saving model ...
+Updating learning rate to 0.000125
+	iters: 100, epoch: 5 | loss: 0.3501182
+	speed: 0.7058s/iter; left time: 2966.5339s
+	iters: 200, epoch: 5 | loss: 0.3212273
+	speed: 0.3479s/iter; left time: 1427.4186s
+	iters: 300, epoch: 5 | loss: 0.3295977
+	speed: 0.3482s/iter; left time: 1393.7107s
+	iters: 400, epoch: 5 | loss: 0.3422579
+	speed: 0.3483s/iter; left time: 1359.3288s
+	iters: 500, epoch: 5 | loss: 0.3374451
+	speed: 0.3479s/iter; left time: 1323.0901s
+	iters: 600, epoch: 5 | loss: 0.3605698
+	speed: 0.3480s/iter; left time: 1288.5861s
+	iters: 700, epoch: 5 | loss: 0.3409965
+	speed: 0.3480s/iter; left time: 1253.9778s
+Epoch: 5 cost time: 249.5433235168457
+Epoch: 5, Steps: 717 | Train Loss: 0.3413724 Vali Loss: 0.4381265 Test Loss: 0.5203839
+Validation loss decreased (0.439814 --> 0.438127).  Saving model ...
+Updating learning rate to 6.25e-05
+	iters: 100, epoch: 6 | loss: 0.3442305
+	speed: 0.7084s/iter; left time: 2469.4206s
+	iters: 200, epoch: 6 | loss: 0.3410032
+	speed: 0.3479s/iter; left time: 1178.0860s
+	iters: 300, epoch: 6 | loss: 0.3661614
+	speed: 0.3480s/iter; left time: 1143.6739s
+	iters: 400, epoch: 6 | loss: 0.3402450
+	speed: 0.3481s/iter; left time: 1109.0183s
+	iters: 500, epoch: 6 | loss: 0.3423283
+	speed: 0.3480s/iter; left time: 1073.9911s
+	iters: 600, epoch: 6 | loss: 0.3384220
+	speed: 0.3479s/iter; left time: 1038.8274s
+	iters: 700, epoch: 6 | loss: 0.3271151
+	speed: 0.3481s/iter; left time: 1004.7396s
+Epoch: 6 cost time: 249.6432249546051
+Epoch: 6, Steps: 717 | Train Loss: 0.3387806 Vali Loss: 0.4360459 Test Loss: 0.5141865
+Validation loss decreased (0.438127 --> 0.436046).  Saving model ...
+Updating learning rate to 3.125e-05
+	iters: 100, epoch: 7 | loss: 0.3419282
+	speed: 0.7072s/iter; left time: 1958.3252s
+	iters: 200, epoch: 7 | loss: 0.3435302
+	speed: 0.3480s/iter; left time: 928.9057s
+	iters: 300, epoch: 7 | loss: 0.3563085
+	speed: 0.3479s/iter; left time: 893.8651s
+	iters: 400, epoch: 7 | loss: 0.3472164
+	speed: 0.3483s/iter; left time: 859.9061s
+	iters: 500, epoch: 7 | loss: 0.3284682
+	speed: 0.3483s/iter; left time: 825.0492s
+	iters: 600, epoch: 7 | loss: 0.3315487
+	speed: 0.3480s/iter; left time: 789.5277s
+	iters: 700, epoch: 7 | loss: 0.3475745
+	speed: 0.3482s/iter; left time: 755.1410s
+Epoch: 7 cost time: 249.57046818733215
+Epoch: 7, Steps: 717 | Train Loss: 0.3372845 Vali Loss: 0.4364388 Test Loss: 0.5203026
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 1.5625e-05
+	iters: 100, epoch: 8 | loss: 0.3309724
+	speed: 0.7074s/iter; left time: 1451.5595s
+	iters: 200, epoch: 8 | loss: 0.3390969
+	speed: 0.3480s/iter; left time: 679.3677s
+	iters: 300, epoch: 8 | loss: 0.3422233
+	speed: 0.3481s/iter; left time: 644.6296s
+	iters: 400, epoch: 8 | loss: 0.3347707
+	speed: 0.3482s/iter; left time: 610.0998s
+	iters: 500, epoch: 8 | loss: 0.3416868
+	speed: 0.3484s/iter; left time: 575.5560s
+	iters: 600, epoch: 8 | loss: 0.3460740
+	speed: 0.3485s/iter; left time: 540.8299s
+	iters: 700, epoch: 8 | loss: 0.3444934
+	speed: 0.3483s/iter; left time: 505.6682s
+Epoch: 8 cost time: 249.66070079803467
+Epoch: 8, Steps: 717 | Train Loss: 0.3364270 Vali Loss: 0.4357296 Test Loss: 0.5175923
+Validation loss decreased (0.436046 --> 0.435730).  Saving model ...
+Updating learning rate to 7.8125e-06
+	iters: 100, epoch: 9 | loss: 0.3368087
+	speed: 0.7068s/iter; left time: 943.5270s
+	iters: 200, epoch: 9 | loss: 0.3401990
+	speed: 0.3480s/iter; left time: 429.8037s
+	iters: 300, epoch: 9 | loss: 0.3358701
+	speed: 0.3479s/iter; left time: 394.8698s
+	iters: 400, epoch: 9 | loss: 0.3308583
+	speed: 0.3482s/iter; left time: 360.4379s
+	iters: 500, epoch: 9 | loss: 0.3371397
+	speed: 0.3481s/iter; left time: 325.5032s
+	iters: 600, epoch: 9 | loss: 0.3444188
+	speed: 0.3482s/iter; left time: 290.7451s
+	iters: 700, epoch: 9 | loss: 0.3440806
+	speed: 0.3481s/iter; left time: 255.8876s
+Epoch: 9 cost time: 249.57031345367432
+Epoch: 9, Steps: 717 | Train Loss: 0.3360369 Vali Loss: 0.4348607 Test Loss: 0.5155781
+Validation loss decreased (0.435730 --> 0.434861).  Saving model ...
+Updating learning rate to 3.90625e-06
+	iters: 100, epoch: 10 | loss: 0.3442060
+	speed: 0.7067s/iter; left time: 436.7618s
+	iters: 200, epoch: 10 | loss: 0.3395991
+	speed: 0.3480s/iter; left time: 180.2798s
+	iters: 300, epoch: 10 | loss: 0.3315516
+	speed: 0.3482s/iter; left time: 145.5544s
+	iters: 400, epoch: 10 | loss: 0.3324459
+	speed: 0.3482s/iter; left time: 110.7279s
+	iters: 500, epoch: 10 | loss: 0.3374931
+	speed: 0.3482s/iter; left time: 75.9076s
+	iters: 600, epoch: 10 | loss: 0.3345402
+	speed: 0.3482s/iter; left time: 41.0837s
+	iters: 700, epoch: 10 | loss: 0.3459756
+	speed: 0.3483s/iter; left time: 6.2690s
+Epoch: 10 cost time: 249.61032891273499
+Epoch: 10, Steps: 717 | Train Loss: 0.3357264 Vali Loss: 0.4351281 Test Loss: 0.5161498
+EarlyStopping counter: 1 out of 3
+Updating learning rate to 1.953125e-06
+>>>>>>>testing : long_term_forecast_traffic_96_720_TimeXer_custom_ftM_sl96_ll48_pl720_dm512_nh8_el2_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2789
+test shape: (2789, 720, 862) (2789, 720, 862)
+test shape: (2789, 720, 862) (2789, 720, 862)
+mse:0.5156689286231995, mae:0.30704131722450256, dtw:Not calculated
