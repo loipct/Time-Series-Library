@@ -1,0 +1,1 @@
+nohup bash ./scripts/final/DePatchTST/Traffic_script/DePatchTST_Traffic.sh > logs/DePatchTST/traffic/DePatchTST_Traffic_Only_Both_patch96 2>&1 &
