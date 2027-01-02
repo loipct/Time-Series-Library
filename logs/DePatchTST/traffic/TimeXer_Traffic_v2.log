@@ -1188,3 +1188,6 @@ EarlyStopping counter: 1 out of 3
 Updating learning rate to 1.953125e-06
 >>>>>>>testing : long_term_forecast_traffic_96_720_TimeXer_custom_ftM_sl96_ll48_pl720_dm512_nh8_el2_dl1_df512_expand2_dc4_fc3_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 test 2789
+test shape: (2789, 720, 862) (2789, 720, 862)
+test shape: (2789, 720, 862) (2789, 720, 862)
+mse:0.5156689286231995, mae:0.30704131722450256, dtw:Not calculated

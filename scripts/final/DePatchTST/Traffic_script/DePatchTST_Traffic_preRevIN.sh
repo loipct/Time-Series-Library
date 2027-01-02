@@ -28,8 +28,8 @@ python -u run.py \
   --learning_rate 0.0005 \
   --dropout 0.1 \
   --revin_mode "preRevIN"\
-  --patch_len 24\
-  --stride 24\
+  --patch_len 96\
+  --stride 96\
   --itr 1
   
 
@@ -59,8 +59,8 @@ python -u run.py \
   --learning_rate 0.0005 \
   --dropout 0.1 \
   --revin_mode "preRevIN"\
-  --patch_len 24\
-  --stride 24\
+  --patch_len 96\
+  --stride 96\
   --itr 1
 
 python -u run.py \
@@ -89,8 +89,8 @@ python -u run.py \
   --learning_rate 0.0005 \
   --dropout 0.1 \
   --revin_mode "preRevIN"\
-  --patch_len 24\
-  --stride 24\
+  --patch_len 96\
+  --stride 96\
   --itr 1
 
 python -u run.py \
@@ -119,6 +119,6 @@ python -u run.py \
   --learning_rate 0.0005 \
   --dropout 0.1 \
   --revin_mode "preRevIN"\
-  --patch_len 24\
-  --stride 24\
+  --patch_len 96\
+  --stride 96\
   --itr 1
